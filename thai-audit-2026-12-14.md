@@ -1,0 +1,6 @@
+# Thai-language audit, Dec 14 2026
+Primary: Department of Cultural Promotion ICH https://www.ich-thailand.org/heritage/detail/65cdc4c33a1da799f48c8017/ ; PRD https://radionarathiwat.prd.go.th/th/content/category/detail/id/57/iid/564977 ; Thai PBS/Ministry https://www.thaipbs.or.th/news/content/573640 ; textiles ICH https://www.ich-thailand.org/article/detail/6291f35836ab3f111c55721c/ and https://www.thaifabricwisdom.com/node/8 ; exhibit https://www.tnews.co.th/publish/pr/665699
+
+Changed: Amarin older-wearer wide collar/3-4 sleeve variant (rule now uncertain with metallic brocade); Boromphiman front OR back opening; Dusit belt/front pleats/wide low neckline; collar measures women ~2.5cm, men 3.5-4cm/5 buttons/sash left; phrae wa = khit+jok; yok not always supplementary weft; Wednesday-night colour variant; Thai names.
+Held: 8+3, sabai counts, Chakri, Siwalai joined+no underlayer, Chakkraphat two layers, mudmee/khit/jok, day colours, UNESCO Dec 2 2026 Xiamen, national inventory 2023, cabinet 26 Mar 2024, exhibit Dec 11-17 Art Jewel 5F 30+ all 8. Proper spelling CRAFTSMANSHIP (some Thai press drops S).
+Unresolved: Siwalai collar/hall-vs-garden, Chitralada ICH button count, men 1979 vs 1980, eight fixed 1964 vs 1964-66, SACIT missing sheets. Links only.

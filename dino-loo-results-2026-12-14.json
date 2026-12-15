@@ -1,0 +1,2608 @@
+{
+  "date": "2026-12-14",
+  "meta": {
+    "model": "facebook/dinov2-large",
+    "device": "cuda",
+    "n": 32,
+    "dim": 1024,
+    "commit_hash": null
+  },
+  "model_reason": "DINOv3 gated; approved Dec 2 but no HF token/secret on Modal (secret names checked Dec 14: only meta-model-api). DINOv2-large ungated, proven Provenance cache/route.",
+  "preprocessing": "EXIF transpose, neutral-grey pad to square, 512px JPEG in memory; model processor to its square input; CLS token, L2-normalized, cosine",
+  "ensemble_groups_visually_verified": [
+    [
+      11,
+      12
+    ],
+    [
+      24,
+      26,
+      27
+    ],
+    [
+      28,
+      30,
+      32
+    ],
+    [
+      35,
+      36,
+      37
+    ],
+    [
+      39,
+      40
+    ],
+    [
+      45,
+      48
+    ],
+    [
+      47,
+      50
+    ],
+    [
+      57,
+      61
+    ],
+    [
+      65,
+      68
+    ],
+    [
+      70,
+      73
+    ],
+    [
+      74,
+      75
+    ]
+  ],
+  "crops_from_blind_test": [
+    11,
+    28,
+    37,
+    48,
+    61,
+    65,
+    73
+  ],
+  "leave_one_out": {
+    "summary": {
+      "overall": {
+        "n": 32,
+        "top1": 21,
+        "top3": 26
+      },
+      "same_style_possible_only": {
+        "n": 29,
+        "top1": 21,
+        "top3": 26
+      },
+      "labelled": {
+        "n": 11,
+        "top1": 7,
+        "top3": 10
+      },
+      "inferred": {
+        "n": 21,
+        "top1": 14,
+        "top3": 16
+      },
+      "crops_blind_test": {
+        "n": 7,
+        "top1": 6,
+        "top3": 7
+      },
+      "whole_blind_test": {
+        "n": 25,
+        "top1": 15,
+        "top3": 19
+      },
+      "per_style": {
+        "Amarin": {
+          "n": 1,
+          "top1": 0,
+          "top3": 0
+        },
+        "Boromphiman": {
+          "n": 4,
+          "top1": 2,
+          "top3": 4
+        },
+        "Chakkraphat": {
+          "n": 5,
+          "top1": 5,
+          "top3": 5
+        },
+        "Chakri": {
+          "n": 3,
+          "top1": 3,
+          "top3": 3
+        },
+        "Chitralada": {
+          "n": 2,
+          "top1": 1,
+          "top3": 2
+        },
+        "Dusit": {
+          "n": 3,
+          "top1": 1,
+          "top3": 2
+        },
+        "Ruean Ton": {
+          "n": 2,
+          "top1": 0,
+          "top3": 1
+        },
+        "Siwalai": {
+          "n": 7,
+          "top1": 6,
+          "top3": 6
+        },
+        "Suea Phra Ratchathan long-sleeve": {
+          "n": 1,
+          "top1": 0,
+          "top3": 0
+        },
+        "Suea Phra Ratchathan long-sleeve+sash": {
+          "n": 3,
+          "top1": 3,
+          "top3": 3
+        },
+        "Suea Phra Ratchathan short-sleeve": {
+          "n": 1,
+          "top1": 0,
+          "top3": 0
+        }
+      }
+    },
+    "rows": [
+      {
+        "no": 7,
+        "style": "Dusit",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": false,
+        "top3_style_match": false,
+        "neighbours": [
+          {
+            "no": 12,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.8494,
+            "same_ensemble": false
+          },
+          {
+            "no": 10,
+            "style": "Boromphiman",
+            "label_basis": "inferred",
+            "cosine": 0.8373,
+            "same_ensemble": false
+          },
+          {
+            "no": 18,
+            "style": "Boromphiman",
+            "label_basis": "inferred",
+            "cosine": 0.7989,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "style": "Chakri",
+        "label_basis": "labelled",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 45,
+            "style": "Chakri",
+            "label_basis": "inferred",
+            "cosine": 0.9074,
+            "same_ensemble": false
+          },
+          {
+            "no": 48,
+            "style": "Chakri",
+            "label_basis": "inferred",
+            "cosine": 0.8016,
+            "same_ensemble": false
+          },
+          {
+            "no": 40,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.7879,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 9,
+        "style": "Amarin",
+        "label_basis": "labelled",
+        "crop_blind_test": false,
+        "same_style_in_pool": false,
+        "top1_style_match": false,
+        "top3_style_match": false,
+        "neighbours": [
+          {
+            "no": 47,
+            "style": "Chitralada",
+            "label_basis": "labelled",
+            "cosine": 0.9479,
+            "same_ensemble": false
+          },
+          {
+            "no": 50,
+            "style": "Chitralada",
+            "label_basis": "labelled",
+            "cosine": 0.9249,
+            "same_ensemble": false
+          },
+          {
+            "no": 74,
+            "style": "Ruean Ton",
+            "label_basis": "inferred",
+            "cosine": 0.905,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 10,
+        "style": "Boromphiman",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": false,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 12,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.886,
+            "same_ensemble": false
+          },
+          {
+            "no": 70,
+            "style": "Boromphiman",
+            "label_basis": "labelled",
+            "cosine": 0.8616,
+            "same_ensemble": false
+          },
+          {
+            "no": 18,
+            "style": "Boromphiman",
+            "label_basis": "inferred",
+            "cosine": 0.8577,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 11,
+        "style": "Siwalai",
+        "label_basis": "inferred",
+        "crop_blind_test": true,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 32,
+            "style": "Siwalai",
+            "label_basis": "labelled",
+            "cosine": 0.7864,
+            "same_ensemble": false
+          },
+          {
+            "no": 73,
+            "style": "Boromphiman",
+            "label_basis": "labelled",
+            "cosine": 0.7602,
+            "same_ensemble": false
+          },
+          {
+            "no": 18,
+            "style": "Boromphiman",
+            "label_basis": "inferred",
+            "cosine": 0.7178,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 12,
+        "style": "Siwalai",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": false,
+        "top3_style_match": false,
+        "neighbours": [
+          {
+            "no": 10,
+            "style": "Boromphiman",
+            "label_basis": "inferred",
+            "cosine": 0.886,
+            "same_ensemble": false
+          },
+          {
+            "no": 7,
+            "style": "Dusit",
+            "label_basis": "inferred",
+            "cosine": 0.8494,
+            "same_ensemble": false
+          },
+          {
+            "no": 70,
+            "style": "Boromphiman",
+            "label_basis": "labelled",
+            "cosine": 0.8158,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 18,
+        "style": "Boromphiman",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 10,
+            "style": "Boromphiman",
+            "label_basis": "inferred",
+            "cosine": 0.8577,
+            "same_ensemble": false
+          },
+          {
+            "no": 70,
+            "style": "Boromphiman",
+            "label_basis": "labelled",
+            "cosine": 0.8482,
+            "same_ensemble": false
+          },
+          {
+            "no": 12,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.8093,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 19,
+        "style": "Suea Phra Ratchathan long-sleeve",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": false,
+        "top1_style_match": false,
+        "top3_style_match": false,
+        "neighbours": [
+          {
+            "no": 20,
+            "style": "Suea Phra Ratchathan short-sleeve",
+            "label_basis": "inferred",
+            "cosine": 0.8423,
+            "same_ensemble": false
+          },
+          {
+            "no": 24,
+            "style": "Suea Phra Ratchathan long-sleeve+sash",
+            "label_basis": "inferred",
+            "cosine": 0.7266,
+            "same_ensemble": false
+          },
+          {
+            "no": 26,
+            "style": "Suea Phra Ratchathan long-sleeve+sash",
+            "label_basis": "inferred",
+            "cosine": 0.7261,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 20,
+        "style": "Suea Phra Ratchathan short-sleeve",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": false,
+        "top1_style_match": false,
+        "top3_style_match": false,
+        "neighbours": [
+          {
+            "no": 19,
+            "style": "Suea Phra Ratchathan long-sleeve",
+            "label_basis": "inferred",
+            "cosine": 0.8423,
+            "same_ensemble": false
+          },
+          {
+            "no": 24,
+            "style": "Suea Phra Ratchathan long-sleeve+sash",
+            "label_basis": "inferred",
+            "cosine": 0.6227,
+            "same_ensemble": false
+          },
+          {
+            "no": 26,
+            "style": "Suea Phra Ratchathan long-sleeve+sash",
+            "label_basis": "inferred",
+            "cosine": 0.5981,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 24,
+        "style": "Suea Phra Ratchathan long-sleeve+sash",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 26,
+            "style": "Suea Phra Ratchathan long-sleeve+sash",
+            "label_basis": "inferred",
+            "cosine": 0.9157,
+            "same_ensemble": true
+          },
+          {
+            "no": 27,
+            "style": "Suea Phra Ratchathan long-sleeve+sash",
+            "label_basis": "inferred",
+            "cosine": 0.8929,
+            "same_ensemble": true
+          },
+          {
+            "no": 75,
+            "style": "Ruean Ton",
+            "label_basis": "inferred",
+            "cosine": 0.7657,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 26,
+        "style": "Suea Phra Ratchathan long-sleeve+sash",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 27,
+            "style": "Suea Phra Ratchathan long-sleeve+sash",
+            "label_basis": "inferred",
+            "cosine": 0.9791,
+            "same_ensemble": true
+          },
+          {
+            "no": 24,
+            "style": "Suea Phra Ratchathan long-sleeve+sash",
+            "label_basis": "inferred",
+            "cosine": 0.9157,
+            "same_ensemble": true
+          },
+          {
+            "no": 50,
+            "style": "Chitralada",
+            "label_basis": "labelled",
+            "cosine": 0.7766,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 27,
+        "style": "Suea Phra Ratchathan long-sleeve+sash",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 26,
+            "style": "Suea Phra Ratchathan long-sleeve+sash",
+            "label_basis": "inferred",
+            "cosine": 0.9791,
+            "same_ensemble": true
+          },
+          {
+            "no": 24,
+            "style": "Suea Phra Ratchathan long-sleeve+sash",
+            "label_basis": "inferred",
+            "cosine": 0.8929,
+            "same_ensemble": true
+          },
+          {
+            "no": 47,
+            "style": "Chitralada",
+            "label_basis": "labelled",
+            "cosine": 0.7591,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 28,
+        "style": "Siwalai",
+        "label_basis": "labelled",
+        "crop_blind_test": true,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 65,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.7893,
+            "same_ensemble": false
+          },
+          {
+            "no": 11,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.716,
+            "same_ensemble": false
+          },
+          {
+            "no": 73,
+            "style": "Boromphiman",
+            "label_basis": "labelled",
+            "cosine": 0.6606,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 30,
+        "style": "Siwalai",
+        "label_basis": "labelled",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 68,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.8302,
+            "same_ensemble": false
+          },
+          {
+            "no": 32,
+            "style": "Siwalai",
+            "label_basis": "labelled",
+            "cosine": 0.8235,
+            "same_ensemble": true
+          },
+          {
+            "no": 12,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.8064,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 32,
+        "style": "Siwalai",
+        "label_basis": "labelled",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 30,
+            "style": "Siwalai",
+            "label_basis": "labelled",
+            "cosine": 0.8235,
+            "same_ensemble": true
+          },
+          {
+            "no": 68,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.815,
+            "same_ensemble": false
+          },
+          {
+            "no": 11,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.7864,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 35,
+        "style": "Chakkraphat",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 36,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.8925,
+            "same_ensemble": true
+          },
+          {
+            "no": 40,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.8016,
+            "same_ensemble": false
+          },
+          {
+            "no": 39,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.7589,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 36,
+        "style": "Chakkraphat",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 35,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.8925,
+            "same_ensemble": true
+          },
+          {
+            "no": 39,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.8246,
+            "same_ensemble": false
+          },
+          {
+            "no": 40,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.8087,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 37,
+        "style": "Chakkraphat",
+        "label_basis": "inferred",
+        "crop_blind_test": true,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 39,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.7989,
+            "same_ensemble": false
+          },
+          {
+            "no": 36,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.7721,
+            "same_ensemble": true
+          },
+          {
+            "no": 35,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.6716,
+            "same_ensemble": true
+          }
+        ]
+      },
+      {
+        "no": 39,
+        "style": "Chakkraphat",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 40,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.8802,
+            "same_ensemble": true
+          },
+          {
+            "no": 36,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.8246,
+            "same_ensemble": false
+          },
+          {
+            "no": 37,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.7989,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 40,
+        "style": "Chakkraphat",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 39,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.8802,
+            "same_ensemble": true
+          },
+          {
+            "no": 45,
+            "style": "Chakri",
+            "label_basis": "inferred",
+            "cosine": 0.8382,
+            "same_ensemble": false
+          },
+          {
+            "no": 36,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.8087,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 45,
+        "style": "Chakri",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 8,
+            "style": "Chakri",
+            "label_basis": "labelled",
+            "cosine": 0.9074,
+            "same_ensemble": false
+          },
+          {
+            "no": 40,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.8382,
+            "same_ensemble": false
+          },
+          {
+            "no": 48,
+            "style": "Chakri",
+            "label_basis": "inferred",
+            "cosine": 0.7534,
+            "same_ensemble": true
+          }
+        ]
+      },
+      {
+        "no": 47,
+        "style": "Chitralada",
+        "label_basis": "labelled",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": false,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 9,
+            "style": "Amarin",
+            "label_basis": "labelled",
+            "cosine": 0.9479,
+            "same_ensemble": false
+          },
+          {
+            "no": 50,
+            "style": "Chitralada",
+            "label_basis": "labelled",
+            "cosine": 0.9478,
+            "same_ensemble": true
+          },
+          {
+            "no": 74,
+            "style": "Ruean Ton",
+            "label_basis": "inferred",
+            "cosine": 0.8654,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 48,
+        "style": "Chakri",
+        "label_basis": "inferred",
+        "crop_blind_test": true,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 8,
+            "style": "Chakri",
+            "label_basis": "labelled",
+            "cosine": 0.8016,
+            "same_ensemble": false
+          },
+          {
+            "no": 45,
+            "style": "Chakri",
+            "label_basis": "inferred",
+            "cosine": 0.7534,
+            "same_ensemble": true
+          },
+          {
+            "no": 39,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.7236,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 50,
+        "style": "Chitralada",
+        "label_basis": "labelled",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 47,
+            "style": "Chitralada",
+            "label_basis": "labelled",
+            "cosine": 0.9478,
+            "same_ensemble": true
+          },
+          {
+            "no": 9,
+            "style": "Amarin",
+            "label_basis": "labelled",
+            "cosine": 0.9249,
+            "same_ensemble": false
+          },
+          {
+            "no": 75,
+            "style": "Ruean Ton",
+            "label_basis": "inferred",
+            "cosine": 0.8896,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 57,
+        "style": "Dusit",
+        "label_basis": "labelled",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": false,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 70,
+            "style": "Boromphiman",
+            "label_basis": "labelled",
+            "cosine": 0.8398,
+            "same_ensemble": false
+          },
+          {
+            "no": 7,
+            "style": "Dusit",
+            "label_basis": "inferred",
+            "cosine": 0.7664,
+            "same_ensemble": false
+          },
+          {
+            "no": 18,
+            "style": "Boromphiman",
+            "label_basis": "inferred",
+            "cosine": 0.751,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 61,
+        "style": "Dusit",
+        "label_basis": "labelled",
+        "crop_blind_test": true,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 7,
+            "style": "Dusit",
+            "label_basis": "inferred",
+            "cosine": 0.7202,
+            "same_ensemble": false
+          },
+          {
+            "no": 18,
+            "style": "Boromphiman",
+            "label_basis": "inferred",
+            "cosine": 0.6997,
+            "same_ensemble": false
+          },
+          {
+            "no": 11,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.6926,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 65,
+        "style": "Siwalai",
+        "label_basis": "inferred",
+        "crop_blind_test": true,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 28,
+            "style": "Siwalai",
+            "label_basis": "labelled",
+            "cosine": 0.7893,
+            "same_ensemble": false
+          },
+          {
+            "no": 37,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.5828,
+            "same_ensemble": false
+          },
+          {
+            "no": 11,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.5537,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 68,
+        "style": "Siwalai",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 30,
+            "style": "Siwalai",
+            "label_basis": "labelled",
+            "cosine": 0.8302,
+            "same_ensemble": false
+          },
+          {
+            "no": 32,
+            "style": "Siwalai",
+            "label_basis": "labelled",
+            "cosine": 0.815,
+            "same_ensemble": false
+          },
+          {
+            "no": 12,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.7646,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 70,
+        "style": "Boromphiman",
+        "label_basis": "labelled",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 10,
+            "style": "Boromphiman",
+            "label_basis": "inferred",
+            "cosine": 0.8616,
+            "same_ensemble": false
+          },
+          {
+            "no": 18,
+            "style": "Boromphiman",
+            "label_basis": "inferred",
+            "cosine": 0.8482,
+            "same_ensemble": false
+          },
+          {
+            "no": 57,
+            "style": "Dusit",
+            "label_basis": "labelled",
+            "cosine": 0.8398,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 73,
+        "style": "Boromphiman",
+        "label_basis": "labelled",
+        "crop_blind_test": true,
+        "same_style_in_pool": true,
+        "top1_style_match": false,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 11,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.7602,
+            "same_ensemble": false
+          },
+          {
+            "no": 28,
+            "style": "Siwalai",
+            "label_basis": "labelled",
+            "cosine": 0.6606,
+            "same_ensemble": false
+          },
+          {
+            "no": 18,
+            "style": "Boromphiman",
+            "label_basis": "inferred",
+            "cosine": 0.5953,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 74,
+        "style": "Ruean Ton",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": false,
+        "top3_style_match": false,
+        "neighbours": [
+          {
+            "no": 9,
+            "style": "Amarin",
+            "label_basis": "labelled",
+            "cosine": 0.905,
+            "same_ensemble": false
+          },
+          {
+            "no": 47,
+            "style": "Chitralada",
+            "label_basis": "labelled",
+            "cosine": 0.8654,
+            "same_ensemble": false
+          },
+          {
+            "no": 50,
+            "style": "Chitralada",
+            "label_basis": "labelled",
+            "cosine": 0.8616,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 75,
+        "style": "Ruean Ton",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": false,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 50,
+            "style": "Chitralada",
+            "label_basis": "labelled",
+            "cosine": 0.8896,
+            "same_ensemble": false
+          },
+          {
+            "no": 74,
+            "style": "Ruean Ton",
+            "label_basis": "inferred",
+            "cosine": 0.8337,
+            "same_ensemble": true
+          },
+          {
+            "no": 9,
+            "style": "Amarin",
+            "label_basis": "labelled",
+            "cosine": 0.8152,
+            "same_ensemble": false
+          }
+        ]
+      }
+    ]
+  },
+  "ensemble_excluded": {
+    "summary": {
+      "overall": {
+        "n": 32,
+        "top1": 16,
+        "top3": 20
+      },
+      "same_style_possible_only": {
+        "n": 22,
+        "top1": 16,
+        "top3": 20
+      },
+      "labelled": {
+        "n": 11,
+        "top1": 6,
+        "top3": 8
+      },
+      "inferred": {
+        "n": 21,
+        "top1": 10,
+        "top3": 12
+      },
+      "crops_blind_test": {
+        "n": 7,
+        "top1": 6,
+        "top3": 7
+      },
+      "whole_blind_test": {
+        "n": 25,
+        "top1": 10,
+        "top3": 13
+      },
+      "per_style": {
+        "Amarin": {
+          "n": 1,
+          "top1": 0,
+          "top3": 0
+        },
+        "Boromphiman": {
+          "n": 4,
+          "top1": 2,
+          "top3": 4
+        },
+        "Chakkraphat": {
+          "n": 5,
+          "top1": 4,
+          "top3": 5
+        },
+        "Chakri": {
+          "n": 3,
+          "top1": 3,
+          "top3": 3
+        },
+        "Chitralada": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0
+        },
+        "Dusit": {
+          "n": 3,
+          "top1": 1,
+          "top3": 2
+        },
+        "Ruean Ton": {
+          "n": 2,
+          "top1": 0,
+          "top3": 0
+        },
+        "Siwalai": {
+          "n": 7,
+          "top1": 6,
+          "top3": 6
+        },
+        "Suea Phra Ratchathan long-sleeve": {
+          "n": 1,
+          "top1": 0,
+          "top3": 0
+        },
+        "Suea Phra Ratchathan long-sleeve+sash": {
+          "n": 3,
+          "top1": 0,
+          "top3": 0
+        },
+        "Suea Phra Ratchathan short-sleeve": {
+          "n": 1,
+          "top1": 0,
+          "top3": 0
+        }
+      }
+    },
+    "rows": [
+      {
+        "no": 7,
+        "style": "Dusit",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": false,
+        "top3_style_match": false,
+        "neighbours": [
+          {
+            "no": 12,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.8494,
+            "same_ensemble": false
+          },
+          {
+            "no": 10,
+            "style": "Boromphiman",
+            "label_basis": "inferred",
+            "cosine": 0.8373,
+            "same_ensemble": false
+          },
+          {
+            "no": 18,
+            "style": "Boromphiman",
+            "label_basis": "inferred",
+            "cosine": 0.7989,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "style": "Chakri",
+        "label_basis": "labelled",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 45,
+            "style": "Chakri",
+            "label_basis": "inferred",
+            "cosine": 0.9074,
+            "same_ensemble": false
+          },
+          {
+            "no": 48,
+            "style": "Chakri",
+            "label_basis": "inferred",
+            "cosine": 0.8016,
+            "same_ensemble": false
+          },
+          {
+            "no": 40,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.7879,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 9,
+        "style": "Amarin",
+        "label_basis": "labelled",
+        "crop_blind_test": false,
+        "same_style_in_pool": false,
+        "top1_style_match": false,
+        "top3_style_match": false,
+        "neighbours": [
+          {
+            "no": 47,
+            "style": "Chitralada",
+            "label_basis": "labelled",
+            "cosine": 0.9479,
+            "same_ensemble": false
+          },
+          {
+            "no": 50,
+            "style": "Chitralada",
+            "label_basis": "labelled",
+            "cosine": 0.9249,
+            "same_ensemble": false
+          },
+          {
+            "no": 74,
+            "style": "Ruean Ton",
+            "label_basis": "inferred",
+            "cosine": 0.905,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 10,
+        "style": "Boromphiman",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": false,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 12,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.886,
+            "same_ensemble": false
+          },
+          {
+            "no": 70,
+            "style": "Boromphiman",
+            "label_basis": "labelled",
+            "cosine": 0.8616,
+            "same_ensemble": false
+          },
+          {
+            "no": 18,
+            "style": "Boromphiman",
+            "label_basis": "inferred",
+            "cosine": 0.8577,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 11,
+        "style": "Siwalai",
+        "label_basis": "inferred",
+        "crop_blind_test": true,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 32,
+            "style": "Siwalai",
+            "label_basis": "labelled",
+            "cosine": 0.7864,
+            "same_ensemble": false
+          },
+          {
+            "no": 73,
+            "style": "Boromphiman",
+            "label_basis": "labelled",
+            "cosine": 0.7602,
+            "same_ensemble": false
+          },
+          {
+            "no": 18,
+            "style": "Boromphiman",
+            "label_basis": "inferred",
+            "cosine": 0.7178,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 12,
+        "style": "Siwalai",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": false,
+        "top3_style_match": false,
+        "neighbours": [
+          {
+            "no": 10,
+            "style": "Boromphiman",
+            "label_basis": "inferred",
+            "cosine": 0.886,
+            "same_ensemble": false
+          },
+          {
+            "no": 7,
+            "style": "Dusit",
+            "label_basis": "inferred",
+            "cosine": 0.8494,
+            "same_ensemble": false
+          },
+          {
+            "no": 70,
+            "style": "Boromphiman",
+            "label_basis": "labelled",
+            "cosine": 0.8158,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 18,
+        "style": "Boromphiman",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 10,
+            "style": "Boromphiman",
+            "label_basis": "inferred",
+            "cosine": 0.8577,
+            "same_ensemble": false
+          },
+          {
+            "no": 70,
+            "style": "Boromphiman",
+            "label_basis": "labelled",
+            "cosine": 0.8482,
+            "same_ensemble": false
+          },
+          {
+            "no": 12,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.8093,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 19,
+        "style": "Suea Phra Ratchathan long-sleeve",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": false,
+        "top1_style_match": false,
+        "top3_style_match": false,
+        "neighbours": [
+          {
+            "no": 20,
+            "style": "Suea Phra Ratchathan short-sleeve",
+            "label_basis": "inferred",
+            "cosine": 0.8423,
+            "same_ensemble": false
+          },
+          {
+            "no": 24,
+            "style": "Suea Phra Ratchathan long-sleeve+sash",
+            "label_basis": "inferred",
+            "cosine": 0.7266,
+            "same_ensemble": false
+          },
+          {
+            "no": 26,
+            "style": "Suea Phra Ratchathan long-sleeve+sash",
+            "label_basis": "inferred",
+            "cosine": 0.7261,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 20,
+        "style": "Suea Phra Ratchathan short-sleeve",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": false,
+        "top1_style_match": false,
+        "top3_style_match": false,
+        "neighbours": [
+          {
+            "no": 19,
+            "style": "Suea Phra Ratchathan long-sleeve",
+            "label_basis": "inferred",
+            "cosine": 0.8423,
+            "same_ensemble": false
+          },
+          {
+            "no": 24,
+            "style": "Suea Phra Ratchathan long-sleeve+sash",
+            "label_basis": "inferred",
+            "cosine": 0.6227,
+            "same_ensemble": false
+          },
+          {
+            "no": 26,
+            "style": "Suea Phra Ratchathan long-sleeve+sash",
+            "label_basis": "inferred",
+            "cosine": 0.5981,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 24,
+        "style": "Suea Phra Ratchathan long-sleeve+sash",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": false,
+        "top1_style_match": false,
+        "top3_style_match": false,
+        "neighbours": [
+          {
+            "no": 75,
+            "style": "Ruean Ton",
+            "label_basis": "inferred",
+            "cosine": 0.7657,
+            "same_ensemble": false
+          },
+          {
+            "no": 50,
+            "style": "Chitralada",
+            "label_basis": "labelled",
+            "cosine": 0.7545,
+            "same_ensemble": false
+          },
+          {
+            "no": 19,
+            "style": "Suea Phra Ratchathan long-sleeve",
+            "label_basis": "inferred",
+            "cosine": 0.7266,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 26,
+        "style": "Suea Phra Ratchathan long-sleeve+sash",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": false,
+        "top1_style_match": false,
+        "top3_style_match": false,
+        "neighbours": [
+          {
+            "no": 50,
+            "style": "Chitralada",
+            "label_basis": "labelled",
+            "cosine": 0.7766,
+            "same_ensemble": false
+          },
+          {
+            "no": 47,
+            "style": "Chitralada",
+            "label_basis": "labelled",
+            "cosine": 0.7682,
+            "same_ensemble": false
+          },
+          {
+            "no": 9,
+            "style": "Amarin",
+            "label_basis": "labelled",
+            "cosine": 0.7653,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 27,
+        "style": "Suea Phra Ratchathan long-sleeve+sash",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": false,
+        "top1_style_match": false,
+        "top3_style_match": false,
+        "neighbours": [
+          {
+            "no": 47,
+            "style": "Chitralada",
+            "label_basis": "labelled",
+            "cosine": 0.7591,
+            "same_ensemble": false
+          },
+          {
+            "no": 9,
+            "style": "Amarin",
+            "label_basis": "labelled",
+            "cosine": 0.7589,
+            "same_ensemble": false
+          },
+          {
+            "no": 50,
+            "style": "Chitralada",
+            "label_basis": "labelled",
+            "cosine": 0.7578,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 28,
+        "style": "Siwalai",
+        "label_basis": "labelled",
+        "crop_blind_test": true,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 65,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.7893,
+            "same_ensemble": false
+          },
+          {
+            "no": 11,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.716,
+            "same_ensemble": false
+          },
+          {
+            "no": 73,
+            "style": "Boromphiman",
+            "label_basis": "labelled",
+            "cosine": 0.6606,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 30,
+        "style": "Siwalai",
+        "label_basis": "labelled",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 68,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.8302,
+            "same_ensemble": false
+          },
+          {
+            "no": 12,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.8064,
+            "same_ensemble": false
+          },
+          {
+            "no": 40,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.7169,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 32,
+        "style": "Siwalai",
+        "label_basis": "labelled",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 68,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.815,
+            "same_ensemble": false
+          },
+          {
+            "no": 11,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.7864,
+            "same_ensemble": false
+          },
+          {
+            "no": 12,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.7249,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 35,
+        "style": "Chakkraphat",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 40,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.8016,
+            "same_ensemble": false
+          },
+          {
+            "no": 39,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.7589,
+            "same_ensemble": false
+          },
+          {
+            "no": 45,
+            "style": "Chakri",
+            "label_basis": "inferred",
+            "cosine": 0.7355,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 36,
+        "style": "Chakkraphat",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 39,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.8246,
+            "same_ensemble": false
+          },
+          {
+            "no": 40,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.8087,
+            "same_ensemble": false
+          },
+          {
+            "no": 45,
+            "style": "Chakri",
+            "label_basis": "inferred",
+            "cosine": 0.7258,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 37,
+        "style": "Chakkraphat",
+        "label_basis": "inferred",
+        "crop_blind_test": true,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 39,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.7989,
+            "same_ensemble": false
+          },
+          {
+            "no": 40,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.6418,
+            "same_ensemble": false
+          },
+          {
+            "no": 48,
+            "style": "Chakri",
+            "label_basis": "inferred",
+            "cosine": 0.6057,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 39,
+        "style": "Chakkraphat",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 36,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.8246,
+            "same_ensemble": false
+          },
+          {
+            "no": 37,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.7989,
+            "same_ensemble": false
+          },
+          {
+            "no": 35,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.7589,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 40,
+        "style": "Chakkraphat",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": false,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 45,
+            "style": "Chakri",
+            "label_basis": "inferred",
+            "cosine": 0.8382,
+            "same_ensemble": false
+          },
+          {
+            "no": 36,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.8087,
+            "same_ensemble": false
+          },
+          {
+            "no": 35,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.8016,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 45,
+        "style": "Chakri",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 8,
+            "style": "Chakri",
+            "label_basis": "labelled",
+            "cosine": 0.9074,
+            "same_ensemble": false
+          },
+          {
+            "no": 40,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.8382,
+            "same_ensemble": false
+          },
+          {
+            "no": 7,
+            "style": "Dusit",
+            "label_basis": "inferred",
+            "cosine": 0.7471,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 47,
+        "style": "Chitralada",
+        "label_basis": "labelled",
+        "crop_blind_test": false,
+        "same_style_in_pool": false,
+        "top1_style_match": false,
+        "top3_style_match": false,
+        "neighbours": [
+          {
+            "no": 9,
+            "style": "Amarin",
+            "label_basis": "labelled",
+            "cosine": 0.9479,
+            "same_ensemble": false
+          },
+          {
+            "no": 74,
+            "style": "Ruean Ton",
+            "label_basis": "inferred",
+            "cosine": 0.8654,
+            "same_ensemble": false
+          },
+          {
+            "no": 75,
+            "style": "Ruean Ton",
+            "label_basis": "inferred",
+            "cosine": 0.806,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 48,
+        "style": "Chakri",
+        "label_basis": "inferred",
+        "crop_blind_test": true,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 8,
+            "style": "Chakri",
+            "label_basis": "labelled",
+            "cosine": 0.8016,
+            "same_ensemble": false
+          },
+          {
+            "no": 39,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.7236,
+            "same_ensemble": false
+          },
+          {
+            "no": 40,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.6995,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 50,
+        "style": "Chitralada",
+        "label_basis": "labelled",
+        "crop_blind_test": false,
+        "same_style_in_pool": false,
+        "top1_style_match": false,
+        "top3_style_match": false,
+        "neighbours": [
+          {
+            "no": 9,
+            "style": "Amarin",
+            "label_basis": "labelled",
+            "cosine": 0.9249,
+            "same_ensemble": false
+          },
+          {
+            "no": 75,
+            "style": "Ruean Ton",
+            "label_basis": "inferred",
+            "cosine": 0.8896,
+            "same_ensemble": false
+          },
+          {
+            "no": 74,
+            "style": "Ruean Ton",
+            "label_basis": "inferred",
+            "cosine": 0.8616,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 57,
+        "style": "Dusit",
+        "label_basis": "labelled",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": false,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 70,
+            "style": "Boromphiman",
+            "label_basis": "labelled",
+            "cosine": 0.8398,
+            "same_ensemble": false
+          },
+          {
+            "no": 7,
+            "style": "Dusit",
+            "label_basis": "inferred",
+            "cosine": 0.7664,
+            "same_ensemble": false
+          },
+          {
+            "no": 18,
+            "style": "Boromphiman",
+            "label_basis": "inferred",
+            "cosine": 0.751,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 61,
+        "style": "Dusit",
+        "label_basis": "labelled",
+        "crop_blind_test": true,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 7,
+            "style": "Dusit",
+            "label_basis": "inferred",
+            "cosine": 0.7202,
+            "same_ensemble": false
+          },
+          {
+            "no": 18,
+            "style": "Boromphiman",
+            "label_basis": "inferred",
+            "cosine": 0.6997,
+            "same_ensemble": false
+          },
+          {
+            "no": 11,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.6926,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 65,
+        "style": "Siwalai",
+        "label_basis": "inferred",
+        "crop_blind_test": true,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 28,
+            "style": "Siwalai",
+            "label_basis": "labelled",
+            "cosine": 0.7893,
+            "same_ensemble": false
+          },
+          {
+            "no": 37,
+            "style": "Chakkraphat",
+            "label_basis": "inferred",
+            "cosine": 0.5828,
+            "same_ensemble": false
+          },
+          {
+            "no": 11,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.5537,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 68,
+        "style": "Siwalai",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 30,
+            "style": "Siwalai",
+            "label_basis": "labelled",
+            "cosine": 0.8302,
+            "same_ensemble": false
+          },
+          {
+            "no": 32,
+            "style": "Siwalai",
+            "label_basis": "labelled",
+            "cosine": 0.815,
+            "same_ensemble": false
+          },
+          {
+            "no": 12,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.7646,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 70,
+        "style": "Boromphiman",
+        "label_basis": "labelled",
+        "crop_blind_test": false,
+        "same_style_in_pool": true,
+        "top1_style_match": true,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 10,
+            "style": "Boromphiman",
+            "label_basis": "inferred",
+            "cosine": 0.8616,
+            "same_ensemble": false
+          },
+          {
+            "no": 18,
+            "style": "Boromphiman",
+            "label_basis": "inferred",
+            "cosine": 0.8482,
+            "same_ensemble": false
+          },
+          {
+            "no": 57,
+            "style": "Dusit",
+            "label_basis": "labelled",
+            "cosine": 0.8398,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 73,
+        "style": "Boromphiman",
+        "label_basis": "labelled",
+        "crop_blind_test": true,
+        "same_style_in_pool": true,
+        "top1_style_match": false,
+        "top3_style_match": true,
+        "neighbours": [
+          {
+            "no": 11,
+            "style": "Siwalai",
+            "label_basis": "inferred",
+            "cosine": 0.7602,
+            "same_ensemble": false
+          },
+          {
+            "no": 28,
+            "style": "Siwalai",
+            "label_basis": "labelled",
+            "cosine": 0.6606,
+            "same_ensemble": false
+          },
+          {
+            "no": 18,
+            "style": "Boromphiman",
+            "label_basis": "inferred",
+            "cosine": 0.5953,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 74,
+        "style": "Ruean Ton",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": false,
+        "top1_style_match": false,
+        "top3_style_match": false,
+        "neighbours": [
+          {
+            "no": 9,
+            "style": "Amarin",
+            "label_basis": "labelled",
+            "cosine": 0.905,
+            "same_ensemble": false
+          },
+          {
+            "no": 47,
+            "style": "Chitralada",
+            "label_basis": "labelled",
+            "cosine": 0.8654,
+            "same_ensemble": false
+          },
+          {
+            "no": 50,
+            "style": "Chitralada",
+            "label_basis": "labelled",
+            "cosine": 0.8616,
+            "same_ensemble": false
+          }
+        ]
+      },
+      {
+        "no": 75,
+        "style": "Ruean Ton",
+        "label_basis": "inferred",
+        "crop_blind_test": false,
+        "same_style_in_pool": false,
+        "top1_style_match": false,
+        "top3_style_match": false,
+        "neighbours": [
+          {
+            "no": 50,
+            "style": "Chitralada",
+            "label_basis": "labelled",
+            "cosine": 0.8896,
+            "same_ensemble": false
+          },
+          {
+            "no": 9,
+            "style": "Amarin",
+            "label_basis": "labelled",
+            "cosine": 0.8152,
+            "same_ensemble": false
+          },
+          {
+            "no": 47,
+            "style": "Chitralada",
+            "label_basis": "labelled",
+            "cosine": 0.806,
+            "same_ensemble": false
+          }
+        ]
+      }
+    ]
+  },
+  "highest_pairs": [
+    {
+      "a": 26,
+      "b": 27,
+      "cosine": 0.9791,
+      "same_ensemble": true,
+      "styles": [
+        "Suea Phra Ratchathan long-sleeve+sash",
+        "Suea Phra Ratchathan long-sleeve+sash"
+      ]
+    },
+    {
+      "a": 9,
+      "b": 47,
+      "cosine": 0.9479,
+      "same_ensemble": false,
+      "styles": [
+        "Amarin",
+        "Chitralada"
+      ]
+    },
+    {
+      "a": 47,
+      "b": 50,
+      "cosine": 0.9478,
+      "same_ensemble": true,
+      "styles": [
+        "Chitralada",
+        "Chitralada"
+      ]
+    },
+    {
+      "a": 9,
+      "b": 50,
+      "cosine": 0.9249,
+      "same_ensemble": false,
+      "styles": [
+        "Amarin",
+        "Chitralada"
+      ]
+    },
+    {
+      "a": 24,
+      "b": 26,
+      "cosine": 0.9157,
+      "same_ensemble": true,
+      "styles": [
+        "Suea Phra Ratchathan long-sleeve+sash",
+        "Suea Phra Ratchathan long-sleeve+sash"
+      ]
+    },
+    {
+      "a": 8,
+      "b": 45,
+      "cosine": 0.9074,
+      "same_ensemble": false,
+      "styles": [
+        "Chakri",
+        "Chakri"
+      ]
+    },
+    {
+      "a": 9,
+      "b": 74,
+      "cosine": 0.905,
+      "same_ensemble": false,
+      "styles": [
+        "Amarin",
+        "Ruean Ton"
+      ]
+    },
+    {
+      "a": 24,
+      "b": 27,
+      "cosine": 0.8929,
+      "same_ensemble": true,
+      "styles": [
+        "Suea Phra Ratchathan long-sleeve+sash",
+        "Suea Phra Ratchathan long-sleeve+sash"
+      ]
+    },
+    {
+      "a": 35,
+      "b": 36,
+      "cosine": 0.8925,
+      "same_ensemble": true,
+      "styles": [
+        "Chakkraphat",
+        "Chakkraphat"
+      ]
+    },
+    {
+      "a": 50,
+      "b": 75,
+      "cosine": 0.8896,
+      "same_ensemble": false,
+      "styles": [
+        "Chitralada",
+        "Ruean Ton"
+      ]
+    },
+    {
+      "a": 10,
+      "b": 12,
+      "cosine": 0.886,
+      "same_ensemble": false,
+      "styles": [
+        "Boromphiman",
+        "Siwalai"
+      ]
+    },
+    {
+      "a": 39,
+      "b": 40,
+      "cosine": 0.8802,
+      "same_ensemble": true,
+      "styles": [
+        "Chakkraphat",
+        "Chakkraphat"
+      ]
+    },
+    {
+      "a": 47,
+      "b": 74,
+      "cosine": 0.8654,
+      "same_ensemble": false,
+      "styles": [
+        "Chitralada",
+        "Ruean Ton"
+      ]
+    },
+    {
+      "a": 10,
+      "b": 70,
+      "cosine": 0.8616,
+      "same_ensemble": false,
+      "styles": [
+        "Boromphiman",
+        "Boromphiman"
+      ]
+    },
+    {
+      "a": 50,
+      "b": 74,
+      "cosine": 0.8616,
+      "same_ensemble": false,
+      "styles": [
+        "Chitralada",
+        "Ruean Ton"
+      ]
+    },
+    {
+      "a": 10,
+      "b": 18,
+      "cosine": 0.8577,
+      "same_ensemble": false,
+      "styles": [
+        "Boromphiman",
+        "Boromphiman"
+      ]
+    },
+    {
+      "a": 7,
+      "b": 12,
+      "cosine": 0.8494,
+      "same_ensemble": false,
+      "styles": [
+        "Dusit",
+        "Siwalai"
+      ]
+    },
+    {
+      "a": 18,
+      "b": 70,
+      "cosine": 0.8482,
+      "same_ensemble": false,
+      "styles": [
+        "Boromphiman",
+        "Boromphiman"
+      ]
+    },
+    {
+      "a": 19,
+      "b": 20,
+      "cosine": 0.8423,
+      "same_ensemble": false,
+      "styles": [
+        "Suea Phra Ratchathan long-sleeve",
+        "Suea Phra Ratchathan short-sleeve"
+      ]
+    },
+    {
+      "a": 57,
+      "b": 70,
+      "cosine": 0.8398,
+      "same_ensemble": false,
+      "styles": [
+        "Dusit",
+        "Boromphiman"
+      ]
+    }
+  ],
+  "highest_non_ensemble_pairs": [
+    {
+      "a": 9,
+      "b": 47,
+      "cosine": 0.9479,
+      "same_ensemble": false,
+      "styles": [
+        "Amarin",
+        "Chitralada"
+      ]
+    },
+    {
+      "a": 9,
+      "b": 50,
+      "cosine": 0.9249,
+      "same_ensemble": false,
+      "styles": [
+        "Amarin",
+        "Chitralada"
+      ]
+    },
+    {
+      "a": 8,
+      "b": 45,
+      "cosine": 0.9074,
+      "same_ensemble": false,
+      "styles": [
+        "Chakri",
+        "Chakri"
+      ]
+    },
+    {
+      "a": 9,
+      "b": 74,
+      "cosine": 0.905,
+      "same_ensemble": false,
+      "styles": [
+        "Amarin",
+        "Ruean Ton"
+      ]
+    },
+    {
+      "a": 50,
+      "b": 75,
+      "cosine": 0.8896,
+      "same_ensemble": false,
+      "styles": [
+        "Chitralada",
+        "Ruean Ton"
+      ]
+    },
+    {
+      "a": 10,
+      "b": 12,
+      "cosine": 0.886,
+      "same_ensemble": false,
+      "styles": [
+        "Boromphiman",
+        "Siwalai"
+      ]
+    },
+    {
+      "a": 47,
+      "b": 74,
+      "cosine": 0.8654,
+      "same_ensemble": false,
+      "styles": [
+        "Chitralada",
+        "Ruean Ton"
+      ]
+    },
+    {
+      "a": 10,
+      "b": 70,
+      "cosine": 0.8616,
+      "same_ensemble": false,
+      "styles": [
+        "Boromphiman",
+        "Boromphiman"
+      ]
+    },
+    {
+      "a": 50,
+      "b": 74,
+      "cosine": 0.8616,
+      "same_ensemble": false,
+      "styles": [
+        "Chitralada",
+        "Ruean Ton"
+      ]
+    },
+    {
+      "a": 10,
+      "b": 18,
+      "cosine": 0.8577,
+      "same_ensemble": false,
+      "styles": [
+        "Boromphiman",
+        "Boromphiman"
+      ]
+    }
+  ]
+}

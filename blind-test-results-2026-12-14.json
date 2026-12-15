@@ -1,0 +1,2504 @@
+{
+  "mode": "blind Ember feature extraction, deterministic rules unchanged",
+  "model": "muse-ember-1.0",
+  "date": "2026-12-14",
+  "calls": 39,
+  "photos": 38,
+  "usage_tokens": {
+    "input_tokens": 61484,
+    "output_tokens": 220562,
+    "total_tokens": 282046,
+    "reasoning_tokens": 211570
+  },
+  "cost": "not returned by API",
+  "all_scored": {
+    "n": 32,
+    "decided": 16,
+    "decided_correct": 12,
+    "decided_wrong": 4,
+    "undecided": 16,
+    "candidate_includes_true": 14,
+    "statuses": {
+      "uncertain": 9,
+      "identified": 16,
+      "unverifiable": 7
+    }
+  },
+  "labelled": {
+    "n": 11,
+    "decided": 2,
+    "decided_correct": 2,
+    "decided_wrong": 0,
+    "undecided": 9,
+    "candidate_includes_true": 4,
+    "statuses": {
+      "identified": 2,
+      "uncertain": 6,
+      "unverifiable": 3
+    }
+  },
+  "inferred": {
+    "n": 21,
+    "decided": 14,
+    "decided_correct": 10,
+    "decided_wrong": 4,
+    "undecided": 7,
+    "candidate_includes_true": 10,
+    "statuses": {
+      "uncertain": 3,
+      "unverifiable": 4,
+      "identified": 14
+    }
+  },
+  "per_style": {
+    "Amarin": {
+      "n": 1,
+      "decided": 0,
+      "decided_correct": 0,
+      "decided_wrong": 0,
+      "undecided": 1,
+      "candidate_includes_true": 0,
+      "statuses": {
+        "uncertain": 1
+      }
+    },
+    "Boromphiman": {
+      "n": 4,
+      "decided": 1,
+      "decided_correct": 1,
+      "decided_wrong": 0,
+      "undecided": 3,
+      "candidate_includes_true": 1,
+      "statuses": {
+        "uncertain": 2,
+        "identified": 1,
+        "unverifiable": 1
+      }
+    },
+    "Chakkraphat": {
+      "n": 5,
+      "decided": 4,
+      "decided_correct": 0,
+      "decided_wrong": 4,
+      "undecided": 1,
+      "candidate_includes_true": 0,
+      "statuses": {
+        "identified": 4,
+        "unverifiable": 1
+      }
+    },
+    "Chakri": {
+      "n": 3,
+      "decided": 2,
+      "decided_correct": 2,
+      "decided_wrong": 0,
+      "undecided": 1,
+      "candidate_includes_true": 2,
+      "statuses": {
+        "identified": 2,
+        "unverifiable": 1
+      }
+    },
+    "Chitralada": {
+      "n": 2,
+      "decided": 0,
+      "decided_correct": 0,
+      "decided_wrong": 0,
+      "undecided": 2,
+      "candidate_includes_true": 2,
+      "statuses": {
+        "uncertain": 2
+      }
+    },
+    "Dusit": {
+      "n": 3,
+      "decided": 1,
+      "decided_correct": 1,
+      "decided_wrong": 0,
+      "undecided": 2,
+      "candidate_includes_true": 1,
+      "statuses": {
+        "uncertain": 1,
+        "identified": 1,
+        "unverifiable": 1
+      }
+    },
+    "Ruean Ton": {
+      "n": 2,
+      "decided": 2,
+      "decided_correct": 2,
+      "decided_wrong": 0,
+      "undecided": 0,
+      "candidate_includes_true": 2,
+      "statuses": {
+        "identified": 2
+      }
+    },
+    "Siwalai": {
+      "n": 7,
+      "decided": 1,
+      "decided_correct": 1,
+      "decided_wrong": 0,
+      "undecided": 6,
+      "candidate_includes_true": 1,
+      "statuses": {
+        "unverifiable": 3,
+        "identified": 1,
+        "uncertain": 3
+      }
+    },
+    "Suea Phra Ratchathan long-sleeve": {
+      "n": 1,
+      "decided": 1,
+      "decided_correct": 1,
+      "decided_wrong": 0,
+      "undecided": 0,
+      "candidate_includes_true": 1,
+      "statuses": {
+        "identified": 1
+      }
+    },
+    "Suea Phra Ratchathan long-sleeve+sash": {
+      "n": 3,
+      "decided": 3,
+      "decided_correct": 3,
+      "decided_wrong": 0,
+      "undecided": 0,
+      "candidate_includes_true": 3,
+      "statuses": {
+        "identified": 3
+      }
+    },
+    "Suea Phra Ratchathan short-sleeve": {
+      "n": 1,
+      "decided": 1,
+      "decided_correct": 1,
+      "decided_wrong": 0,
+      "undecided": 0,
+      "candidate_includes_true": 1,
+      "statuses": {
+        "identified": 1
+      }
+    }
+  },
+  "hard_pair": [
+    {
+      "no": 9,
+      "label": "Amarin",
+      "label_basis": "labelled",
+      "predicted": null,
+      "candidates": [],
+      "status": "uncertain"
+    },
+    {
+      "no": 47,
+      "label": "Chitralada",
+      "label_basis": "labelled",
+      "predicted": null,
+      "candidates": [
+        "Chitralada",
+        "Amarin"
+      ],
+      "status": "uncertain"
+    },
+    {
+      "no": 50,
+      "label": "Chitralada",
+      "label_basis": "labelled",
+      "predicted": null,
+      "candidates": [
+        "Chitralada",
+        "Amarin"
+      ],
+      "status": "uncertain"
+    }
+  ],
+  "errors_and_undecided": [
+    {
+      "no": 7,
+      "label": "Dusit",
+      "label_basis": "inferred",
+      "predicted": null,
+      "candidates": [],
+      "status": "uncertain",
+      "evidence": [
+        "construction checklist incomplete or contradictory"
+      ]
+    },
+    {
+      "no": 9,
+      "label": "Amarin",
+      "label_basis": "labelled",
+      "predicted": null,
+      "candidates": [],
+      "status": "uncertain",
+      "evidence": [
+        "construction checklist incomplete or contradictory"
+      ]
+    },
+    {
+      "no": 10,
+      "label": "Boromphiman",
+      "label_basis": "inferred",
+      "predicted": null,
+      "candidates": [],
+      "status": "uncertain",
+      "evidence": [
+        "construction checklist incomplete or contradictory"
+      ]
+    },
+    {
+      "no": 11,
+      "label": "Siwalai",
+      "label_basis": "inferred",
+      "predicted": null,
+      "candidates": [],
+      "status": "unverifiable",
+      "evidence": [
+        "not a whole garment; close-up can support weave only"
+      ]
+    },
+    {
+      "no": 28,
+      "label": "Siwalai",
+      "label_basis": "labelled",
+      "predicted": null,
+      "candidates": [],
+      "status": "unverifiable",
+      "evidence": [
+        "not a whole garment; close-up can support weave only"
+      ]
+    },
+    {
+      "no": 30,
+      "label": "Siwalai",
+      "label_basis": "labelled",
+      "predicted": null,
+      "candidates": [],
+      "status": "uncertain",
+      "evidence": [
+        "construction checklist incomplete or contradictory"
+      ]
+    },
+    {
+      "no": 32,
+      "label": "Siwalai",
+      "label_basis": "labelled",
+      "predicted": null,
+      "candidates": [],
+      "status": "uncertain",
+      "evidence": [
+        "construction checklist incomplete or contradictory"
+      ]
+    },
+    {
+      "no": 35,
+      "label": "Chakkraphat",
+      "label_basis": "inferred",
+      "predicted": "Chakri",
+      "candidates": [
+        "Chakri"
+      ],
+      "status": "identified",
+      "evidence": [
+        "one sabai",
+        "one shoulder bare"
+      ]
+    },
+    {
+      "no": 36,
+      "label": "Chakkraphat",
+      "label_basis": "inferred",
+      "predicted": "Chakri",
+      "candidates": [
+        "Chakri"
+      ],
+      "status": "identified",
+      "evidence": [
+        "one sabai",
+        "one shoulder bare"
+      ]
+    },
+    {
+      "no": 37,
+      "label": "Chakkraphat",
+      "label_basis": "inferred",
+      "predicted": null,
+      "candidates": [],
+      "status": "unverifiable",
+      "evidence": [
+        "not a whole garment; close-up can support weave only"
+      ]
+    },
+    {
+      "no": 39,
+      "label": "Chakkraphat",
+      "label_basis": "inferred",
+      "predicted": "Chakri",
+      "candidates": [
+        "Chakri"
+      ],
+      "status": "identified",
+      "evidence": [
+        "one sabai",
+        "one shoulder bare"
+      ]
+    },
+    {
+      "no": 40,
+      "label": "Chakkraphat",
+      "label_basis": "inferred",
+      "predicted": "Chakri",
+      "candidates": [
+        "Chakri"
+      ],
+      "status": "identified",
+      "evidence": [
+        "one sabai",
+        "one shoulder bare"
+      ]
+    },
+    {
+      "no": 47,
+      "label": "Chitralada",
+      "label_basis": "labelled",
+      "predicted": null,
+      "candidates": [
+        "Chitralada",
+        "Amarin"
+      ],
+      "status": "uncertain",
+      "evidence": [
+        "long sleeves, no sabai, no belt",
+        "fabric richness alone does not settle Chitralada vs Amarin",
+        "uncertain without a lean: plain/subdued top or non-gold hue is not a Chitralada lean; need readable sinh close-up or reliable context"
+      ]
+    },
+    {
+      "no": 48,
+      "label": "Chakri",
+      "label_basis": "inferred",
+      "predicted": null,
+      "candidates": [],
+      "status": "unverifiable",
+      "evidence": [
+        "not a whole garment; close-up can support weave only"
+      ]
+    },
+    {
+      "no": 50,
+      "label": "Chitralada",
+      "label_basis": "labelled",
+      "predicted": null,
+      "candidates": [
+        "Chitralada",
+        "Amarin"
+      ],
+      "status": "uncertain",
+      "evidence": [
+        "long sleeves, no sabai, no belt",
+        "fabric richness alone does not settle Chitralada vs Amarin",
+        "uncertain without a lean: plain/subdued top or non-gold hue is not a Chitralada lean; need readable sinh close-up or reliable context"
+      ]
+    },
+    {
+      "no": 61,
+      "label": "Dusit",
+      "label_basis": "labelled",
+      "predicted": null,
+      "candidates": [],
+      "status": "unverifiable",
+      "evidence": [
+        "not a whole garment; close-up can support weave only"
+      ]
+    },
+    {
+      "no": 65,
+      "label": "Siwalai",
+      "label_basis": "inferred",
+      "predicted": null,
+      "candidates": [],
+      "status": "unverifiable",
+      "evidence": [
+        "not a whole garment; close-up can support weave only"
+      ]
+    },
+    {
+      "no": 68,
+      "label": "Siwalai",
+      "label_basis": "inferred",
+      "predicted": null,
+      "candidates": [],
+      "status": "uncertain",
+      "evidence": [
+        "construction checklist incomplete or contradictory"
+      ]
+    },
+    {
+      "no": 70,
+      "label": "Boromphiman",
+      "label_basis": "labelled",
+      "predicted": null,
+      "candidates": [],
+      "status": "uncertain",
+      "evidence": [
+        "construction checklist incomplete or contradictory"
+      ]
+    },
+    {
+      "no": 73,
+      "label": "Boromphiman",
+      "label_basis": "labelled",
+      "predicted": null,
+      "candidates": [],
+      "status": "unverifiable",
+      "evidence": [
+        "not a whole garment; close-up can support weave only"
+      ]
+    }
+  ],
+  "uncertain_rows_descriptive": [
+    {
+      "no": 13,
+      "label": "Chitralada vs Amarin",
+      "predicted": null,
+      "candidates": [],
+      "status": "uncertain",
+      "evidence": [
+        "construction checklist incomplete or contradictory"
+      ]
+    },
+    {
+      "no": 15,
+      "label": "Chitralada vs Amarin",
+      "predicted": null,
+      "candidates": [
+        "Chitralada",
+        "Amarin"
+      ],
+      "status": "uncertain",
+      "evidence": [
+        "long sleeves, no sabai, no belt",
+        "fabric richness alone does not settle Chitralada vs Amarin",
+        "uncertain without a lean: plain/subdued top or non-gold hue is not a Chitralada lean; need readable sinh close-up or reliable context"
+      ]
+    },
+    {
+      "no": 16,
+      "label": "Chitralada vs Amarin",
+      "predicted": null,
+      "candidates": [],
+      "status": "uncertain",
+      "evidence": [
+        "construction checklist incomplete or contradictory"
+      ]
+    },
+    {
+      "no": 22,
+      "label": "Chitralada vs Amarin",
+      "predicted": null,
+      "candidates": [
+        "Chitralada",
+        "Amarin"
+      ],
+      "status": "uncertain",
+      "evidence": [
+        "long sleeves, no sabai, no belt",
+        "fabric richness alone does not settle Chitralada vs Amarin",
+        "uncertain without a lean: plain/subdued top or non-gold hue is not a Chitralada lean; need readable sinh close-up or reliable context"
+      ]
+    },
+    {
+      "no": 23,
+      "label": "Chitralada vs Amarin",
+      "predicted": null,
+      "candidates": [],
+      "status": "uncertain",
+      "evidence": [
+        "construction checklist incomplete or contradictory"
+      ]
+    },
+    {
+      "no": 44,
+      "label": "mixed group",
+      "predicted": "Chakri",
+      "candidates": [
+        "Chakri"
+      ],
+      "status": "identified",
+      "evidence": [
+        "one sabai",
+        "one shoulder bare"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "no": 7,
+      "blind_id": "item-022",
+      "label": "Dusit",
+      "category": "style",
+      "label_basis": "inferred",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "none",
+        "collar": "round",
+        "sabai_count": null,
+        "shoulder_bare": true,
+        "belt": true,
+        "front_buttons": 0,
+        "joined_top_skirt": null,
+        "front_pleats_hanging_panel": true,
+        "beaded_bodice": true,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": false,
+        "textile_closeup": {},
+        "colors": [
+          "gold",
+          "silver"
+        ],
+        "notes": "Single principal foreground garment assessed; other displayed garments in background excluded. No readable textile weave close-up. Diagonal shoulder-cloth edge across bodice is ambiguous and a separate shoulder cloth behind is not confidently attributable, so sabai_count is null rather than 0 or 2. Belt covers waist join."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 358
+        },
+        "output_tokens": 5444,
+        "output_tokens_details": {
+          "reasoning_tokens": 5244
+        },
+        "total_tokens": 7062
+      },
+      "predicted": null,
+      "candidates": [],
+      "status": "uncertain",
+      "evidence": [
+        "construction checklist incomplete or contradictory"
+      ]
+    },
+    {
+      "no": 8,
+      "blind_id": "item-025",
+      "label": "Chakri",
+      "category": "style",
+      "label_basis": "labelled",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "none",
+        "collar": "strapless",
+        "sabai_count": 1,
+        "shoulder_bare": true,
+        "belt": true,
+        "front_buttons": 0,
+        "joined_top_skirt": false,
+        "front_pleats_hanging_panel": true,
+        "beaded_bodice": false,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": null,
+        "textile_closeup": {},
+        "colors": [
+          "pale blue",
+          "silver-grey",
+          "gold"
+        ],
+        "notes": "Centre foreground whole garment only: strapless bodice, one shoulder bare, one diagonal draped shoulder cloth crossing the torso and hanging down the side, with separate diagonal gold-coloured jewelry over it; waist belt with large central buckle; long skirt with vertical front hanging panel to the hem; no sleeves, front buttons, trousers, waist sash, or beaded bodice visible; no cuffs to assess and no readable textile close-up present."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 5433,
+        "output_tokens_details": {
+          "reasoning_tokens": 5220
+        },
+        "total_tokens": 7051
+      },
+      "predicted": "Chakri",
+      "candidates": [
+        "Chakri"
+      ],
+      "status": "identified",
+      "evidence": [
+        "one sabai",
+        "one shoulder bare"
+      ]
+    },
+    {
+      "no": 9,
+      "blind_id": "item-034",
+      "label": "Amarin",
+      "category": "style",
+      "label_basis": "labelled",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "ambiguous",
+        "collar": "standing",
+        "sabai_count": 0,
+        "shoulder_bare": false,
+        "belt": false,
+        "front_buttons": 4,
+        "joined_top_skirt": false,
+        "front_pleats_hanging_panel": false,
+        "beaded_bodice": false,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": false,
+        "textile_closeup": {},
+        "colors": [
+          "pink",
+          "gold"
+        ],
+        "notes": "Single complete garment on central mannequin shown whole; background partial garments excluded. Standing collar band visible; four front buttons; separate top and skirt with visible horizontal seam; no diagonal draped shoulder cloth across bodice; no belt, sash, beading, trousers, or front pleated panel visible. Sleeve cuffs extend below top hem over upper skirt but no wrist or hand landmark is visible on the armless form, so long versus three-quarter length is ambiguous. No readable textile weave close-up is present."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 358
+        },
+        "output_tokens": 4797,
+        "output_tokens_details": {
+          "reasoning_tokens": 4550
+        },
+        "total_tokens": 6415
+      },
+      "predicted": null,
+      "candidates": [],
+      "status": "uncertain",
+      "evidence": [
+        "construction checklist incomplete or contradictory"
+      ]
+    },
+    {
+      "no": 10,
+      "blind_id": "item-021",
+      "label": "Boromphiman",
+      "category": "style",
+      "label_basis": "inferred",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "ambiguous",
+        "collar": "standing",
+        "sabai_count": 0,
+        "shoulder_bare": false,
+        "belt": true,
+        "front_buttons": 0,
+        "joined_top_skirt": null,
+        "front_pleats_hanging_panel": true,
+        "beaded_bodice": false,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": false,
+        "textile_closeup": {},
+        "colors": [
+          "dark teal",
+          "silver",
+          "grey",
+          "black",
+          "gold"
+        ],
+        "notes": "Centre foreground front-facing whole garment on armless mannequin; standing collar band visible; sleeves end near waist-to-hip level with no wrist landmark, long vs three-quarter ambiguous, no cuff slits visible; no diagonal shoulder cloth edge visible on bodice; gold belt at waist obscures top-skirt junction; vertical striped panel hangs down centre front of skirt; no front buttons, beading, trousers, or bare shoulders visible."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 5177,
+        "output_tokens_details": {
+          "reasoning_tokens": 4964
+        },
+        "total_tokens": 6795
+      },
+      "predicted": null,
+      "candidates": [],
+      "status": "uncertain",
+      "evidence": [
+        "construction checklist incomplete or contradictory"
+      ]
+    },
+    {
+      "no": 11,
+      "blind_id": "item-035",
+      "label": "Siwalai",
+      "category": "style",
+      "label_basis": "inferred",
+      "features": {
+        "image_type": "closeup",
+        "garment_count": 1,
+        "sleeves": "ambiguous",
+        "collar": "standing",
+        "sabai_count": 1,
+        "shoulder_bare": false,
+        "belt": true,
+        "front_buttons": null,
+        "joined_top_skirt": null,
+        "front_pleats_hanging_panel": true,
+        "beaded_bodice": false,
+        "trousers": null,
+        "waist_sash": false,
+        "cuff_slits": null,
+        "textile_closeup": {},
+        "colors": [
+          "gold",
+          "brown",
+          "magenta"
+        ],
+        "notes": "Image is cropped below the hips; cuffs and lower garment hem are not visible. One diagonal shoulder cloth is visible across the bodice in the same gold-brown pattern as the garment; dark brown fabric at the side is its reverse or back fall and is not counted separately. The diagonal chest jewel is not a sabai. Sleeve length is ambiguous because sleeves are cropped and no cuff or wrist is visible on the armless mannequin. Front buttons are obscured by the chest jewel, shoulder cloth and belt buckle. A pleated hanging panel is visible below the belt."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 358
+        },
+        "output_tokens": 3238,
+        "output_tokens_details": {
+          "reasoning_tokens": 2977
+        },
+        "total_tokens": 4856
+      },
+      "predicted": null,
+      "candidates": [],
+      "status": "unverifiable",
+      "evidence": [
+        "not a whole garment; close-up can support weave only"
+      ]
+    },
+    {
+      "no": 12,
+      "blind_id": "item-038",
+      "label": "Siwalai",
+      "category": "style",
+      "label_basis": "inferred",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "long",
+        "collar": "standing",
+        "sabai_count": 1,
+        "shoulder_bare": false,
+        "belt": true,
+        "front_buttons": 0,
+        "joined_top_skirt": null,
+        "front_pleats_hanging_panel": true,
+        "beaded_bodice": false,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": null,
+        "textile_closeup": {},
+        "colors": [
+          "gold",
+          "brown",
+          "red"
+        ],
+        "notes": "Principal central garment only; background garments ignored. One diagonal shoulder cloth in same patterned fabric as dress forms a visible diagonal edge across bodice; dark fall at side is its reverse, not a second cloth. Sleeve cuffs extend well below waist to hip/thigh level. Belt covers waist so top-skirt join not visible. Cuff slits not discernible at this distance. Central front hanging panel visible below belt."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 358
+        },
+        "output_tokens": 9962,
+        "output_tokens_details": {
+          "reasoning_tokens": 9734
+        },
+        "total_tokens": 11580
+      },
+      "predicted": "Siwalai",
+      "candidates": [
+        "Siwalai"
+      ],
+      "status": "identified",
+      "evidence": [
+        "long sleeves",
+        "one sabai"
+      ]
+    },
+    {
+      "no": 13,
+      "blind_id": "item-007",
+      "label": "Chitralada vs Amarin",
+      "category": "uncertain",
+      "label_basis": "uncertain",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "ambiguous",
+        "collar": "unknown",
+        "sabai_count": 0,
+        "shoulder_bare": false,
+        "belt": false,
+        "front_buttons": 3,
+        "joined_top_skirt": false,
+        "front_pleats_hanging_panel": false,
+        "beaded_bodice": false,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": false,
+        "textile_closeup": {},
+        "colors": [
+          "pale yellow",
+          "gold"
+        ],
+        "notes": "Neckline/collar cropped out of frame. Sleeves end below waist on armless mannequin with no wrist landmark, so long versus three-quarter is ambiguous. No diagonal shoulder cloth edge visible on bodice; top and skirt are separate with a visible top hem at waist. Cuffs visible with no slit seen."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 6306,
+        "output_tokens_details": {
+          "reasoning_tokens": 6096
+        },
+        "total_tokens": 7924
+      },
+      "predicted": null,
+      "candidates": [],
+      "status": "uncertain",
+      "evidence": [
+        "construction checklist incomplete or contradictory"
+      ]
+    },
+    {
+      "no": 15,
+      "blind_id": "item-004",
+      "label": "Chitralada vs Amarin",
+      "category": "uncertain",
+      "label_basis": "uncertain",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "long",
+        "collar": "standing",
+        "sabai_count": 0,
+        "shoulder_bare": false,
+        "belt": false,
+        "front_buttons": 4,
+        "joined_top_skirt": false,
+        "front_pleats_hanging_panel": false,
+        "beaded_bodice": false,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": false,
+        "textile_closeup": {},
+        "colors": [
+          "pale yellow",
+          "gold"
+        ],
+        "notes": "Armless display form with sleeve cuffs extending well below the top hem onto the upper skirt area. Standing collar band and four front buttons on the top, with a separate patterned skirt overlapping below the top hem. No diagonal shoulder cloth, belt, waist sash, front pleats or beaded bodice visible; the necklace is separate jewelry around the neck. Cuff hems are visible with no slit shown."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 8065,
+        "output_tokens_details": {
+          "reasoning_tokens": 7839
+        },
+        "total_tokens": 9683
+      },
+      "predicted": null,
+      "candidates": [
+        "Chitralada",
+        "Amarin"
+      ],
+      "status": "uncertain",
+      "evidence": [
+        "long sleeves, no sabai, no belt",
+        "fabric richness alone does not settle Chitralada vs Amarin",
+        "uncertain without a lean: plain/subdued top or non-gold hue is not a Chitralada lean; need readable sinh close-up or reliable context"
+      ]
+    },
+    {
+      "no": 16,
+      "blind_id": "item-008",
+      "label": "Chitralada vs Amarin",
+      "category": "uncertain",
+      "label_basis": "uncertain",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "ambiguous",
+        "collar": "standing",
+        "sabai_count": 0,
+        "shoulder_bare": false,
+        "belt": false,
+        "front_buttons": 4,
+        "joined_top_skirt": false,
+        "front_pleats_hanging_panel": false,
+        "beaded_bodice": false,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": false,
+        "textile_closeup": {},
+        "colors": [
+          "cream",
+          "pale gold",
+          "gold",
+          "silver-grey"
+        ],
+        "notes": "Single whole garment on armless mannequin in centre; top and skirt separate at waist; cuffs extend below waist but no wrist landmark, so long vs three-quarter not distinguishable; no diagonal shoulder cloth visible across bodice, necklace at neck is jewellery not a shoulder cloth; no cuff slits, front pleats, beads, trousers, belt or sash visible."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 4191,
+        "output_tokens_details": {
+          "reasoning_tokens": 3965
+        },
+        "total_tokens": 5809
+      },
+      "predicted": null,
+      "candidates": [],
+      "status": "uncertain",
+      "evidence": [
+        "construction checklist incomplete or contradictory"
+      ]
+    },
+    {
+      "no": 18,
+      "blind_id": "item-027",
+      "label": "Boromphiman",
+      "category": "style",
+      "label_basis": "inferred",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "long",
+        "collar": "standing",
+        "sabai_count": 0,
+        "shoulder_bare": false,
+        "belt": true,
+        "front_buttons": 0,
+        "joined_top_skirt": null,
+        "front_pleats_hanging_panel": true,
+        "beaded_bodice": false,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": false,
+        "textile_closeup": {},
+        "colors": [
+          "sage green",
+          "grey-green",
+          "gold",
+          "pinkish brown"
+        ],
+        "notes": "Single principal garment in centre foreground; background garments are smaller and partial and are not counted. No diagonal draped shoulder cloth or camouflaged diagonal sabai edge visible; the diagonal element across the upper chest is necklace jewelry. Shoulders are covered. Wide gold-colored belt with central ornament at the waist; belt obscures the waist junction so joined top/skirt cannot be determined. A central front hanging panel is visible over the belt and down the skirt front; no distinct waist sash separate from the belt and that panel is visible. Cuffs extend well below waist/hip to the upper skirt, supporting long sleeves despite the armless mannequin; no cuff slits, front buttons, beading, or trousers visible. No readable textile weave close-up is present."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 358
+        },
+        "output_tokens": 9838,
+        "output_tokens_details": {
+          "reasoning_tokens": 9531
+        },
+        "total_tokens": 11456
+      },
+      "predicted": "Boromphiman",
+      "candidates": [
+        "Boromphiman"
+      ],
+      "status": "identified",
+      "evidence": [
+        "long sleeves",
+        "no sabai",
+        "belt"
+      ]
+    },
+    {
+      "no": 19,
+      "blind_id": "item-032",
+      "label": "Suea Phra Ratchathan long-sleeve",
+      "category": "mens",
+      "label_basis": "inferred",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "long",
+        "collar": "standing",
+        "sabai_count": 0,
+        "shoulder_bare": false,
+        "belt": false,
+        "front_buttons": 5,
+        "joined_top_skirt": false,
+        "front_pleats_hanging_panel": false,
+        "beaded_bodice": false,
+        "trousers": true,
+        "waist_sash": false,
+        "cuff_slits": false,
+        "textile_closeup": {},
+        "colors": [
+          "dark blue",
+          "teal",
+          "black"
+        ],
+        "notes": "Principal centre top shown complete from standing collar to hem, with long sleeves ending in wide cuffs below waist at hip level. Vertical front placket with 5 buttons and geometric diamond pattern. Separate black trousers visible below the top hem. No diagonal shoulder cloth, belt, waist sash, front pleats, or beading visible. Trouser hem is cropped at the bottom and the partial outfit at right is excluded."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 358
+        },
+        "output_tokens": 5414,
+        "output_tokens_details": {
+          "reasoning_tokens": 5184
+        },
+        "total_tokens": 7032
+      },
+      "predicted": "Suea Phra Ratchathan long-sleeve",
+      "candidates": [
+        "Suea Phra Ratchathan long-sleeve"
+      ],
+      "status": "identified",
+      "evidence": [
+        "trousers",
+        "long sleeves",
+        "no sash reported"
+      ]
+    },
+    {
+      "no": 20,
+      "blind_id": "item-010",
+      "label": "Suea Phra Ratchathan short-sleeve",
+      "category": "mens",
+      "label_basis": "inferred",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "short",
+        "collar": "standing",
+        "sabai_count": 0,
+        "shoulder_bare": false,
+        "belt": null,
+        "front_buttons": 5,
+        "joined_top_skirt": false,
+        "front_pleats_hanging_panel": false,
+        "beaded_bodice": false,
+        "trousers": true,
+        "waist_sash": null,
+        "cuff_slits": false,
+        "textile_closeup": {},
+        "colors": [
+          "mustard yellow",
+          "white",
+          "black"
+        ],
+        "notes": "Short sleeves with banded cuffs and no visible cuff slits; standing collar band; five visible front buttons; one chest pocket and two lower pockets; separate top hem over black trousers; no diagonal shoulder cloth visible across bodice; waistband covered by top hem."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 2903,
+        "output_tokens_details": {
+          "reasoning_tokens": 2703
+        },
+        "total_tokens": 4521
+      },
+      "predicted": "Suea Phra Ratchathan short-sleeve",
+      "candidates": [
+        "Suea Phra Ratchathan short-sleeve"
+      ],
+      "status": "identified",
+      "evidence": [
+        "trousers",
+        "short sleeves"
+      ]
+    },
+    {
+      "no": 22,
+      "blind_id": "item-014",
+      "label": "Chitralada vs Amarin",
+      "category": "uncertain",
+      "label_basis": "uncertain",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "long",
+        "collar": "standing",
+        "sabai_count": 0,
+        "shoulder_bare": false,
+        "belt": false,
+        "front_buttons": 4,
+        "joined_top_skirt": false,
+        "front_pleats_hanging_panel": false,
+        "beaded_bodice": false,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": false,
+        "textile_closeup": {},
+        "colors": [
+          "beige",
+          "brown",
+          "tan",
+          "gold"
+        ],
+        "notes": "Single central complete outfit on armless mannequin; partial garment at right edge excluded. Standing neck band, long sleeves extending below waist to upper-skirt level, four centre-front buttons. Separate fitted top and long straight skirt with all-over geometric pattern and border band near hem; no diagonal shoulder cloth, sash, belt, front pleats, or beading visible."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 2388,
+        "output_tokens_details": {
+          "reasoning_tokens": 2192
+        },
+        "total_tokens": 4006
+      },
+      "predicted": null,
+      "candidates": [
+        "Chitralada",
+        "Amarin"
+      ],
+      "status": "uncertain",
+      "evidence": [
+        "long sleeves, no sabai, no belt",
+        "fabric richness alone does not settle Chitralada vs Amarin",
+        "uncertain without a lean: plain/subdued top or non-gold hue is not a Chitralada lean; need readable sinh close-up or reliable context"
+      ]
+    },
+    {
+      "no": 23,
+      "blind_id": "item-016",
+      "label": "Chitralada vs Amarin",
+      "category": "uncertain",
+      "label_basis": "uncertain",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "ambiguous",
+        "collar": "standing",
+        "sabai_count": 0,
+        "shoulder_bare": false,
+        "belt": false,
+        "front_buttons": 4,
+        "joined_top_skirt": false,
+        "front_pleats_hanging_panel": false,
+        "beaded_bodice": false,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": false,
+        "textile_closeup": {},
+        "colors": [
+          "light bronze-brown",
+          "dark brown",
+          "gold-toned"
+        ],
+        "notes": "Single outfit on armless mannequin, lower skirt cropped by frame. Sleeves extend below the top hem but there is no wrist landmark to distinguish long from three-quarter. No diagonal shoulder cloth visible across the bodice; no belt, sash, beading, pleats, or cuff slits visible."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 3052,
+        "output_tokens_details": {
+          "reasoning_tokens": 2840
+        },
+        "total_tokens": 4670
+      },
+      "predicted": null,
+      "candidates": [],
+      "status": "uncertain",
+      "evidence": [
+        "construction checklist incomplete or contradictory"
+      ]
+    },
+    {
+      "no": 24,
+      "blind_id": "item-012",
+      "label": "Suea Phra Ratchathan long-sleeve+sash",
+      "category": "mens",
+      "label_basis": "inferred",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "long",
+        "collar": "standing",
+        "sabai_count": 0,
+        "shoulder_bare": false,
+        "belt": false,
+        "front_buttons": 4,
+        "joined_top_skirt": false,
+        "front_pleats_hanging_panel": false,
+        "beaded_bodice": false,
+        "trousers": true,
+        "waist_sash": true,
+        "cuff_slits": false,
+        "textile_closeup": {},
+        "colors": [
+          "purple",
+          "gold",
+          "red-orange",
+          "dark navy"
+        ],
+        "notes": "Standing collar band, sleeves extending to hip level, four visible front buttons, separate red waist sash tied at side with hanging ends, and dark trousers below. No diagonal shoulder cloth edge or bare shoulder visible."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 2707,
+        "output_tokens_details": {
+          "reasoning_tokens": 2516
+        },
+        "total_tokens": 4325
+      },
+      "predicted": "Suea Phra Ratchathan long-sleeve+sash",
+      "candidates": [
+        "Suea Phra Ratchathan long-sleeve+sash"
+      ],
+      "status": "identified",
+      "evidence": [
+        "trousers",
+        "long sleeves",
+        "waist sash"
+      ]
+    },
+    {
+      "no": 26,
+      "blind_id": "item-033",
+      "label": "Suea Phra Ratchathan long-sleeve+sash",
+      "category": "mens",
+      "label_basis": "inferred",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "long",
+        "collar": "standing",
+        "sabai_count": 0,
+        "shoulder_bare": false,
+        "belt": false,
+        "front_buttons": 5,
+        "joined_top_skirt": false,
+        "front_pleats_hanging_panel": false,
+        "beaded_bodice": false,
+        "trousers": true,
+        "waist_sash": true,
+        "cuff_slits": false,
+        "textile_closeup": {},
+        "colors": [
+          "purple",
+          "gold",
+          "red",
+          "black"
+        ],
+        "notes": "Partial garment at left edge excluded. Principal centre garment has long sleeves with cuffs extending below the waist to the jacket hem, a standing collar band, no diagonal shoulder cloth, a red waist wrap with hanging tail, and black trousers. Five front buttons are visible along the centre front above and below the waist wrap. No pleated front panel or beaded bodice visible."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 358
+        },
+        "output_tokens": 3937,
+        "output_tokens_details": {
+          "reasoning_tokens": 3714
+        },
+        "total_tokens": 5555
+      },
+      "predicted": "Suea Phra Ratchathan long-sleeve+sash",
+      "candidates": [
+        "Suea Phra Ratchathan long-sleeve+sash"
+      ],
+      "status": "identified",
+      "evidence": [
+        "trousers",
+        "long sleeves",
+        "waist sash"
+      ]
+    },
+    {
+      "no": 27,
+      "blind_id": "item-017",
+      "label": "Suea Phra Ratchathan long-sleeve+sash",
+      "category": "mens",
+      "label_basis": "inferred",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "long",
+        "collar": "standing",
+        "sabai_count": 0,
+        "shoulder_bare": false,
+        "belt": false,
+        "front_buttons": 5,
+        "joined_top_skirt": false,
+        "front_pleats_hanging_panel": false,
+        "beaded_bodice": false,
+        "trousers": true,
+        "waist_sash": true,
+        "cuff_slits": null,
+        "textile_closeup": {},
+        "colors": [
+          "brown",
+          "gold",
+          "maroon",
+          "red-orange",
+          "black"
+        ],
+        "notes": "Single full-length central outfit fully visible; cropped partial garment at left edge ignored. Long sleeves end at hip level on armless mannequin. Standing collar band visible. No diagonal shoulder cloth across bodice; red cloth is around waist with hanging ends. Five front buttons visible; midsection partly covered by waist sash. Cuff ends visible but small slits not discernible from front."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 4489,
+        "output_tokens_details": {
+          "reasoning_tokens": 4259
+        },
+        "total_tokens": 6107
+      },
+      "predicted": "Suea Phra Ratchathan long-sleeve+sash",
+      "candidates": [
+        "Suea Phra Ratchathan long-sleeve+sash"
+      ],
+      "status": "identified",
+      "evidence": [
+        "trousers",
+        "long sleeves",
+        "waist sash"
+      ]
+    },
+    {
+      "no": 28,
+      "blind_id": "item-026",
+      "label": "Siwalai",
+      "category": "style",
+      "label_basis": "labelled",
+      "features": {
+        "image_type": "closeup",
+        "garment_count": 1,
+        "sleeves": "unknown",
+        "collar": "standing",
+        "sabai_count": 1,
+        "shoulder_bare": false,
+        "belt": null,
+        "front_buttons": null,
+        "joined_top_skirt": null,
+        "front_pleats_hanging_panel": null,
+        "beaded_bodice": true,
+        "trousers": null,
+        "waist_sash": null,
+        "cuff_slits": null,
+        "textile_closeup": {
+          "raised_metallic_brocade": true
+        },
+        "colors": [
+          "blue",
+          "gold"
+        ],
+        "notes": "Close crop of neck and chest only; sleeve ends, waist and lower garment are outside frame. A single diagonal fabric edge with beaded trim crosses the bodice and matches the bodice pattern, counted as one shoulder cloth; no second separately draped cloth is visible. Large pendant obscures centre front."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 358
+        },
+        "output_tokens": 4063,
+        "output_tokens_details": {
+          "reasoning_tokens": 3854
+        },
+        "total_tokens": 5681
+      },
+      "predicted": null,
+      "candidates": [],
+      "status": "unverifiable",
+      "evidence": [
+        "not a whole garment; close-up can support weave only"
+      ]
+    },
+    {
+      "no": 30,
+      "blind_id": "item-019",
+      "label": "Siwalai",
+      "category": "style",
+      "label_basis": "labelled",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "ambiguous",
+        "collar": "standing",
+        "sabai_count": 1,
+        "shoulder_bare": false,
+        "belt": true,
+        "front_buttons": 0,
+        "joined_top_skirt": true,
+        "front_pleats_hanging_panel": true,
+        "beaded_bodice": false,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": false,
+        "textile_closeup": {},
+        "colors": [
+          "gold",
+          "black",
+          "dark brown",
+          "navy blue",
+          "pink",
+          "grey",
+          "muted blue"
+        ],
+        "notes": "One complete garment centered on a mannequin. One diagonal shoulder cloth crosses the bodice; its contrasting dark blue fall behind the side is treated as the reverse of the same cloth, with no second separately draped shoulder cloth clearly visible. Standing collar band at the neck. Belt with central buckle at the waist over a long skirt with a dark central front hanging panel to the hem. Sleeves end below the waist on an armless mannequin with no wrist landmark, so long versus three-quarter length is ambiguous. No textile close-up inset is present."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 7878,
+        "output_tokens_details": {
+          "reasoning_tokens": 7603
+        },
+        "total_tokens": 9496
+      },
+      "predicted": null,
+      "candidates": [],
+      "status": "uncertain",
+      "evidence": [
+        "construction checklist incomplete or contradictory"
+      ]
+    },
+    {
+      "no": 32,
+      "blind_id": "item-037",
+      "label": "Siwalai",
+      "category": "style",
+      "label_basis": "labelled",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "ambiguous",
+        "collar": "standing",
+        "sabai_count": 1,
+        "shoulder_bare": false,
+        "belt": true,
+        "front_buttons": null,
+        "joined_top_skirt": null,
+        "front_pleats_hanging_panel": true,
+        "beaded_bodice": true,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": false,
+        "textile_closeup": {},
+        "colors": [
+          "dark blue",
+          "gold",
+          "black",
+          "brown"
+        ],
+        "notes": "Single diagonal shoulder cloth with bordered edge across the bodice; its dark reverse hanging at the side/back is the same cloth and is not counted as a second, and no separate pleated inner shoulder cloth is visible. Sleeves hang from an armless mannequin with cuffs ending around waist to hip level, so long versus three-quarter is ambiguous. Front closure is obscured by the diagonal cloth and chest ornament with no buttons visible, and the waist junction is obscured by the belt. Lower hem is cropped by the frame edge."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 358
+        },
+        "output_tokens": 8651,
+        "output_tokens_details": {
+          "reasoning_tokens": 8395
+        },
+        "total_tokens": 10269
+      },
+      "predicted": null,
+      "candidates": [],
+      "status": "uncertain",
+      "evidence": [
+        "construction checklist incomplete or contradictory"
+      ]
+    },
+    {
+      "no": 35,
+      "blind_id": "item-024",
+      "label": "Chakkraphat",
+      "category": "style",
+      "label_basis": "inferred",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "ambiguous",
+        "collar": "round",
+        "sabai_count": 1,
+        "shoulder_bare": true,
+        "belt": true,
+        "front_buttons": null,
+        "joined_top_skirt": null,
+        "front_pleats_hanging_panel": false,
+        "beaded_bodice": false,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": null,
+        "textile_closeup": {},
+        "colors": [
+          "pink",
+          "gold",
+          "dark purple",
+          "brown"
+        ],
+        "notes": "Single complete garment on armless mannequin. One embroidered diagonal shoulder cloth crosses the front with fringed end at waist; contrasting dark purple cloth hanging at side/back is its back fall/reverse, not a second separately draped front cloth, so sabai_count is 1 and no second front diagonal layer is visible. One shoulder surface is exposed. Shallow round neckline with no standing band visible. Gold belt/chain at waist covers top-to-skirt junction and front bodice is largely covered by shoulder cloth, so joined construction and front buttons are not visible. No pleated front hanging panel distinct from skirt, no beaded bodice, no trousers, and no broad waist sash distinct from belt are visible. Sleeve cuff is not separate from shoulder-cloth back fall on armless mannequin, so sleeve length and cuff slits are ambiguous/not visible."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 15930,
+        "output_tokens_details": {
+          "reasoning_tokens": 15601
+        },
+        "total_tokens": 17548
+      },
+      "predicted": "Chakri",
+      "candidates": [
+        "Chakri"
+      ],
+      "status": "identified",
+      "evidence": [
+        "one sabai",
+        "one shoulder bare"
+      ]
+    },
+    {
+      "no": 36,
+      "blind_id": "item-036",
+      "label": "Chakkraphat",
+      "category": "style",
+      "label_basis": "inferred",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "none",
+        "collar": "unknown",
+        "sabai_count": 1,
+        "shoulder_bare": true,
+        "belt": true,
+        "front_buttons": null,
+        "joined_top_skirt": false,
+        "front_pleats_hanging_panel": false,
+        "beaded_bodice": null,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": null,
+        "textile_closeup": {},
+        "colors": [
+          "magenta pink",
+          "gold",
+          "dark purple",
+          "brown",
+          "beige"
+        ],
+        "notes": "One principal mannequin garment. The front diagonal embroidered shoulder cloth has fringe and a diagonal ornament. The dark purple side/back hanging portion is treated as the back fall or reverse of that single shoulder cloth, not a second shoulder cloth. One shoulder is exposed and no sleeve or cuff is visible; the hanging portion extends well below the hip and has no cuff. The underlying bodice and neckline are hidden by the drape, so collar, buttons and beading cannot be assessed. A separate patterned wrap skirt is worn below a gold belt with a central ornament; no trousers are visible."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 358
+        },
+        "output_tokens": 8564,
+        "output_tokens_details": {
+          "reasoning_tokens": 8289
+        },
+        "total_tokens": 10182
+      },
+      "predicted": "Chakri",
+      "candidates": [
+        "Chakri"
+      ],
+      "status": "identified",
+      "evidence": [
+        "one sabai",
+        "one shoulder bare"
+      ]
+    },
+    {
+      "no": 37,
+      "blind_id": "item-013",
+      "label": "Chakkraphat",
+      "category": "style",
+      "label_basis": "inferred",
+      "features": {
+        "image_type": "closeup",
+        "garment_count": 1,
+        "sleeves": "ambiguous",
+        "collar": "unknown",
+        "sabai_count": 1,
+        "shoulder_bare": true,
+        "belt": true,
+        "front_buttons": null,
+        "joined_top_skirt": false,
+        "front_pleats_hanging_panel": true,
+        "beaded_bodice": null,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": null,
+        "textile_closeup": {},
+        "colors": [
+          "magenta",
+          "gold",
+          "dark purple",
+          "green",
+          "brown"
+        ],
+        "notes": "Mannequin cropped at neck and mid-lower garment. One diagonal embroidered shoulder cloth with fringe covers the bodice; the diagonal jewelled chain on it is jewellery, not a second shoulder cloth. One shoulder is bare; the opposite sleeve extends out of the frame on an armless mannequin, so sleeve length and cuff are ambiguous/unseen. Neckline and front buttons are obscured by the shoulder cloth. A gold belt is visible at the waist over a separate gold-patterned lower wrap, with a small striped panel hanging at front centre below the belt, partially cropped."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 4130,
+        "output_tokens_details": {
+          "reasoning_tokens": 3860
+        },
+        "total_tokens": 5748
+      },
+      "predicted": null,
+      "candidates": [],
+      "status": "unverifiable",
+      "evidence": [
+        "not a whole garment; close-up can support weave only"
+      ]
+    },
+    {
+      "no": 39,
+      "blind_id": "item-020",
+      "label": "Chakkraphat",
+      "category": "style",
+      "label_basis": "inferred",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "ambiguous",
+        "collar": "strapless",
+        "sabai_count": 1,
+        "shoulder_bare": true,
+        "belt": true,
+        "front_buttons": null,
+        "joined_top_skirt": false,
+        "front_pleats_hanging_panel": null,
+        "beaded_bodice": false,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": null,
+        "textile_closeup": {},
+        "colors": [
+          "red",
+          "gold",
+          "pink",
+          "purple",
+          "green",
+          "silver"
+        ],
+        "notes": "Single principal ensemble in foreground; background garment not counted. One embroidered diagonal shoulder cloth is visible; the diagonal jewelled chain is jewellery, not a cloth, and the red pleated side fabric is not counted as a second shoulder cloth. One shoulder is bare above a straight top edge. A belt at the waist separates top and skirt. Bodice front is covered by the shoulder cloth so buttons are not visible. Sleeve fabric extends below waist/hip on an armless mannequin but cuff and wrist are not visible, so long versus three-quarter cannot be determined. Front skirt panel is visible but pleating versus woven striping is not readable, and cuff slits are not visible."
+      },
+      "error": null,
+      "attempts": 2,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 358
+        },
+        "output_tokens": 15835,
+        "output_tokens_details": {
+          "reasoning_tokens": 15541
+        },
+        "total_tokens": 17453
+      },
+      "predicted": "Chakri",
+      "candidates": [
+        "Chakri"
+      ],
+      "status": "identified",
+      "evidence": [
+        "one sabai",
+        "one shoulder bare"
+      ]
+    },
+    {
+      "no": 40,
+      "blind_id": "item-018",
+      "label": "Chakkraphat",
+      "category": "style",
+      "label_basis": "inferred",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "none",
+        "collar": "strapless",
+        "sabai_count": 1,
+        "shoulder_bare": true,
+        "belt": true,
+        "front_buttons": null,
+        "joined_top_skirt": false,
+        "front_pleats_hanging_panel": true,
+        "beaded_bodice": false,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": null,
+        "textile_closeup": {},
+        "colors": [
+          "gold",
+          "deep red",
+          "pink",
+          "purple",
+          "brown"
+        ],
+        "notes": "Single central whole garment on armless mannequin; background garments excluded. No sleeves; underlying top is strapless with bare shoulders and is covered diagonally by one embroidered shoulder cloth, whose red reverse/back fall hangs down the back and is not counted as a second cloth. Ornate belt at waist separates top and skirt; long skirt with central front hanging pleated panel. No front button column visible; small dark elements on shoulder-cloth edge not counted. No readable weave close-up."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 358
+        },
+        "output_tokens": 8434,
+        "output_tokens_details": {
+          "reasoning_tokens": 8181
+        },
+        "total_tokens": 10052
+      },
+      "predicted": "Chakri",
+      "candidates": [
+        "Chakri"
+      ],
+      "status": "identified",
+      "evidence": [
+        "one sabai",
+        "one shoulder bare"
+      ]
+    },
+    {
+      "no": 44,
+      "blind_id": "item-023",
+      "label": "mixed group",
+      "category": "uncertain",
+      "label_basis": "uncertain",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "none",
+        "collar": "strapless",
+        "sabai_count": 1,
+        "shoulder_bare": true,
+        "belt": true,
+        "front_buttons": 0,
+        "joined_top_skirt": false,
+        "front_pleats_hanging_panel": false,
+        "beaded_bodice": false,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": null,
+        "textile_closeup": {},
+        "colors": [
+          "purple",
+          "mauve",
+          "gold"
+        ],
+        "notes": "Central complete garment only; background and cropped foreground garments excluded. Purple shoulder cloth with a long hanging fall on the side is counted as one sabai; the gold rope/chain at the waist is jewelry, not a shoulder cloth, and the back/side fall is not counted as a second sabai. No readable textile close-up present."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 358
+        },
+        "output_tokens": 6205,
+        "output_tokens_details": {
+          "reasoning_tokens": 5990
+        },
+        "total_tokens": 7823
+      },
+      "predicted": "Chakri",
+      "candidates": [
+        "Chakri"
+      ],
+      "status": "identified",
+      "evidence": [
+        "one sabai",
+        "one shoulder bare"
+      ]
+    },
+    {
+      "no": 45,
+      "blind_id": "item-002",
+      "label": "Chakri",
+      "category": "style",
+      "label_basis": "inferred",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "none",
+        "collar": "strapless",
+        "sabai_count": 1,
+        "shoulder_bare": true,
+        "belt": true,
+        "front_buttons": 0,
+        "joined_top_skirt": false,
+        "front_pleats_hanging_panel": true,
+        "beaded_bodice": false,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": null,
+        "textile_closeup": {},
+        "colors": [
+          "purple",
+          "gold"
+        ],
+        "notes": "Single complete central garment; partial side garments excluded. One shoulder bare, the other covered by one draped shoulder cloth with a long fall down one side; diagonal gold chain is jewelry and is not counted as a sabai. Separate bodice and long skirt with a wide belt at the waist, no front buttons, trousers, or waist sash. A front central skirt panel hangs to the hem."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 3796,
+        "output_tokens_details": {
+          "reasoning_tokens": 3599
+        },
+        "total_tokens": 5414
+      },
+      "predicted": "Chakri",
+      "candidates": [
+        "Chakri"
+      ],
+      "status": "identified",
+      "evidence": [
+        "one sabai",
+        "one shoulder bare"
+      ]
+    },
+    {
+      "no": 47,
+      "blind_id": "item-015",
+      "label": "Chitralada",
+      "category": "style",
+      "label_basis": "labelled",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "long",
+        "collar": "standing",
+        "sabai_count": 0,
+        "shoulder_bare": false,
+        "belt": false,
+        "front_buttons": 5,
+        "joined_top_skirt": false,
+        "front_pleats_hanging_panel": false,
+        "beaded_bodice": false,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": false,
+        "textile_closeup": {},
+        "colors": [
+          "pink"
+        ],
+        "notes": "Central foreground garment only; visible standing collar band, five centre-front buttons, sleeves extending well below the waist, and a separate long skirt. No diagonal shoulder cloth, belt, waist sash, trousers, front pleats or hanging panel, beaded bodice, or cuff slit is visible."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 5440,
+        "output_tokens_details": {
+          "reasoning_tokens": 5267
+        },
+        "total_tokens": 7058
+      },
+      "predicted": null,
+      "candidates": [
+        "Chitralada",
+        "Amarin"
+      ],
+      "status": "uncertain",
+      "evidence": [
+        "long sleeves, no sabai, no belt",
+        "fabric richness alone does not settle Chitralada vs Amarin",
+        "uncertain without a lean: plain/subdued top or non-gold hue is not a Chitralada lean; need readable sinh close-up or reliable context"
+      ]
+    },
+    {
+      "no": 48,
+      "blind_id": "item-009",
+      "label": "Chakri",
+      "category": "style",
+      "label_basis": "inferred",
+      "features": {
+        "image_type": "closeup",
+        "garment_count": 1,
+        "sleeves": "none",
+        "collar": "strapless",
+        "sabai_count": 1,
+        "shoulder_bare": true,
+        "belt": true,
+        "front_buttons": 0,
+        "joined_top_skirt": false,
+        "front_pleats_hanging_panel": true,
+        "beaded_bodice": false,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": false,
+        "textile_closeup": {},
+        "colors": [
+          "purple",
+          "gold",
+          "brown"
+        ],
+        "notes": "Single mannequin display cropped at the neck and below the upper skirt, hem not visible. One pleated purple shoulder cloth is draped across the bodice and over one shoulder with a back fall on the opposite side, counted as one; the diagonal gold chain is jewelry, not a cloth. The other shoulder is bare. Gold belt with ornate buckle at the waist, patterned skirt below, and a small striped hanging panel at centre front below the buckle are visible; no buttons, beaded bodice, trousers, waist sash, sleeves, or cuffs are visible."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 3924,
+        "output_tokens_details": {
+          "reasoning_tokens": 3662
+        },
+        "total_tokens": 5542
+      },
+      "predicted": null,
+      "candidates": [],
+      "status": "unverifiable",
+      "evidence": [
+        "not a whole garment; close-up can support weave only"
+      ]
+    },
+    {
+      "no": 50,
+      "blind_id": "item-030",
+      "label": "Chitralada",
+      "category": "style",
+      "label_basis": "labelled",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "long",
+        "collar": "standing",
+        "sabai_count": 0,
+        "shoulder_bare": false,
+        "belt": false,
+        "front_buttons": 5,
+        "joined_top_skirt": false,
+        "front_pleats_hanging_panel": false,
+        "beaded_bodice": false,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": false,
+        "textile_closeup": {},
+        "colors": [
+          "pink"
+        ],
+        "notes": "Single central garment; background garments ignored. Standing collar band visible. Five front buttons in a vertical center line. No diagonal draped shoulder cloth or diagonal bodice edge visible; small necklace at collar is not a sabai. Sleeve cuffs on armless mannequin extend well below waist to hip level, supporting long. Waist seam separates top from long skirt; no belt, sash, front pleats, hanging panel, beading, or trousers visible; no cuff slit visible at cuff ends."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 358
+        },
+        "output_tokens": 2967,
+        "output_tokens_details": {
+          "reasoning_tokens": 2725
+        },
+        "total_tokens": 4585
+      },
+      "predicted": null,
+      "candidates": [
+        "Chitralada",
+        "Amarin"
+      ],
+      "status": "uncertain",
+      "evidence": [
+        "long sleeves, no sabai, no belt",
+        "fabric richness alone does not settle Chitralada vs Amarin",
+        "uncertain without a lean: plain/subdued top or non-gold hue is not a Chitralada lean; need readable sinh close-up or reliable context"
+      ]
+    },
+    {
+      "no": 57,
+      "blind_id": "item-031",
+      "label": "Dusit",
+      "category": "style",
+      "label_basis": "labelled",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "none",
+        "collar": "round",
+        "sabai_count": 0,
+        "shoulder_bare": true,
+        "belt": true,
+        "front_buttons": 0,
+        "joined_top_skirt": null,
+        "front_pleats_hanging_panel": true,
+        "beaded_bodice": true,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": false,
+        "textile_closeup": {},
+        "colors": [
+          "olive green",
+          "yellow",
+          "pink",
+          "gold",
+          "beige"
+        ],
+        "notes": "Sleeveless bodice with shallow round neckline and no standing band, straps over shoulder tops and upper arms uncovered; no diagonal shoulder cloth visible across bodice; yellow waist belt with central ornament obscures waist junction; long vertical patterned panel hangs from waist down front of ankle-length wrap skirt; no trousers, front buttons, or cuffs visible."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 358
+        },
+        "output_tokens": 3484,
+        "output_tokens_details": {
+          "reasoning_tokens": 3260
+        },
+        "total_tokens": 5102
+      },
+      "predicted": "Dusit",
+      "candidates": [
+        "Dusit"
+      ],
+      "status": "identified",
+      "evidence": [
+        "sleeveless",
+        "no sabai",
+        "beaded bodice"
+      ]
+    },
+    {
+      "no": 61,
+      "blind_id": "item-006",
+      "label": "Dusit",
+      "category": "style",
+      "label_basis": "labelled",
+      "features": {
+        "image_type": "closeup",
+        "garment_count": 1,
+        "sleeves": "none",
+        "collar": "round",
+        "sabai_count": 0,
+        "shoulder_bare": true,
+        "belt": true,
+        "front_buttons": 0,
+        "joined_top_skirt": null,
+        "front_pleats_hanging_panel": true,
+        "beaded_bodice": true,
+        "trousers": null,
+        "waist_sash": false,
+        "cuff_slits": false,
+        "textile_closeup": {},
+        "colors": [
+          "olive green",
+          "gold",
+          "beige"
+        ],
+        "notes": "Single sleeveless garment on armless mannequin, cropped below mid-skirt; shallow round neckline with beaded trim and no standing band; bodice shows repeated beaded pattern, no diagonal shoulder cloth edge visible across bodice, necklace is jewelry only; wide gold belt with ornate central ornament at waist obscures top-to-skirt junction; narrow pleated hanging panel centered below belt buckle; lower extent, hem and legs not visible so trousers and joined construction cannot be confirmed."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 2802,
+        "output_tokens_details": {
+          "reasoning_tokens": 2556
+        },
+        "total_tokens": 4420
+      },
+      "predicted": null,
+      "candidates": [],
+      "status": "unverifiable",
+      "evidence": [
+        "not a whole garment; close-up can support weave only"
+      ]
+    },
+    {
+      "no": 65,
+      "blind_id": "item-011",
+      "label": "Siwalai",
+      "category": "style",
+      "label_basis": "inferred",
+      "features": {
+        "image_type": "closeup",
+        "garment_count": 1,
+        "sleeves": "unknown",
+        "collar": "standing",
+        "sabai_count": null,
+        "shoulder_bare": false,
+        "belt": null,
+        "front_buttons": null,
+        "joined_top_skirt": null,
+        "front_pleats_hanging_panel": null,
+        "beaded_bodice": false,
+        "trousers": null,
+        "waist_sash": null,
+        "cuff_slits": null,
+        "textile_closeup": {
+          "raised_metallic_brocade": true
+        },
+        "colors": [
+          "maroon",
+          "gold",
+          "pink",
+          "purple"
+        ],
+        "notes": "Cropped close view from neck to below waist; cuffs, waist, hem and lower garment are not in frame. Standing collar band is visible. Shoulders are covered. Centre front is obscured by a pendant necklace; no buttons are visible. A diagonal chain is jewelry, not counted as a sabai. A possible diagonal cloth edge in matching pattern is ambiguous, so sabai_count is null. Bodice fabric itself shows woven pattern, not beadwork; the ornament is the pendant jewelry."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 6674,
+        "output_tokens_details": {
+          "reasoning_tokens": 6420
+        },
+        "total_tokens": 8292
+      },
+      "predicted": null,
+      "candidates": [],
+      "status": "unverifiable",
+      "evidence": [
+        "not a whole garment; close-up can support weave only"
+      ]
+    },
+    {
+      "no": 68,
+      "blind_id": "item-028",
+      "label": "Siwalai",
+      "category": "style",
+      "label_basis": "inferred",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "ambiguous",
+        "collar": "standing",
+        "sabai_count": 1,
+        "shoulder_bare": false,
+        "belt": true,
+        "front_buttons": 0,
+        "joined_top_skirt": null,
+        "front_pleats_hanging_panel": true,
+        "beaded_bodice": false,
+        "trousers": false,
+        "waist_sash": true,
+        "cuff_slits": true,
+        "textile_closeup": {},
+        "colors": [
+          "gold",
+          "red",
+          "brown",
+          "orange",
+          "yellow",
+          "pink",
+          "blue"
+        ],
+        "notes": "Single whole garment on armless mannequin in centre. Sleeves ambiguous long vs three_quarter: no wrist landmark, cuffs at hip level below waist. Standing collar band visible. One diagonal draped shoulder cloth with clear edge across bodice in matching fabric; contrasting red reverse/back fall not counted as second sabai. Yellow belt with front buckle covers waist, so joined top/skirt not visible. No front buttons on exposed front. Vertical pleated hanging panel down front of skirt. Short striped sash end visible below front buckle. Small cuff slit visible at cuff hem. No readable textile weave close-up."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 6811,
+        "output_tokens_details": {
+          "reasoning_tokens": 6559
+        },
+        "total_tokens": 8429
+      },
+      "predicted": null,
+      "candidates": [],
+      "status": "uncertain",
+      "evidence": [
+        "construction checklist incomplete or contradictory"
+      ]
+    },
+    {
+      "no": 70,
+      "blind_id": "item-003",
+      "label": "Boromphiman",
+      "category": "style",
+      "label_basis": "labelled",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "ambiguous",
+        "collar": "standing",
+        "sabai_count": 0,
+        "shoulder_bare": false,
+        "belt": true,
+        "front_buttons": 0,
+        "joined_top_skirt": null,
+        "front_pleats_hanging_panel": true,
+        "beaded_bodice": false,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": false,
+        "textile_closeup": {},
+        "colors": [
+          "peach",
+          "gold",
+          "tan",
+          "brown"
+        ],
+        "notes": "Single whole garment on armless mannequin; standing collar band visible; sleeves extend below waist but without wrist landmark long vs three-quarter is ambiguous; no diagonal shoulder-cloth edge visible across bodice and central pendant is jewellery, so sabai_count 0; shoulders covered; belt at waist obscures top-skirt junction; no front buttons visible; skirt has central front hanging panel with pleated bow at waist centre; no beading on bodice; long skirt, no trousers; no cuff slits visible at sleeve ends."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 7405,
+        "output_tokens_details": {
+          "reasoning_tokens": 7149
+        },
+        "total_tokens": 9023
+      },
+      "predicted": null,
+      "candidates": [],
+      "status": "uncertain",
+      "evidence": [
+        "construction checklist incomplete or contradictory"
+      ]
+    },
+    {
+      "no": 73,
+      "blind_id": "item-029",
+      "label": "Boromphiman",
+      "category": "style",
+      "label_basis": "labelled",
+      "features": {
+        "image_type": "closeup",
+        "garment_count": 1,
+        "sleeves": "ambiguous",
+        "collar": "standing",
+        "sabai_count": 0,
+        "shoulder_bare": false,
+        "belt": true,
+        "front_buttons": 0,
+        "joined_top_skirt": null,
+        "front_pleats_hanging_panel": false,
+        "beaded_bodice": false,
+        "trousers": null,
+        "waist_sash": false,
+        "cuff_slits": null,
+        "textile_closeup": {},
+        "colors": [
+          "peach pink",
+          "gold",
+          "beige",
+          "brown"
+        ],
+        "notes": "Cropped torso view on an armless mannequin; sleeves extend beyond the bottom of the frame and cuffs are not visible, so sleeve length is ambiguous. Standing collar band visible at the neck. No diagonal draped shoulder-cloth edge visible across the bodice; the central pendant is jewellery. Front bodice is plain with no buttons, pleats or beading visible. Waist junction and lower garment are cropped and partly covered by a gold waist band, so joined top/skirt, trousers, waist sash distinction beyond the visible band, and cuff slits are not visible."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 358
+        },
+        "output_tokens": 3853,
+        "output_tokens_details": {
+          "reasoning_tokens": 3586
+        },
+        "total_tokens": 5471
+      },
+      "predicted": null,
+      "candidates": [],
+      "status": "unverifiable",
+      "evidence": [
+        "not a whole garment; close-up can support weave only"
+      ]
+    },
+    {
+      "no": 74,
+      "blind_id": "item-001",
+      "label": "Ruean Ton",
+      "category": "style",
+      "label_basis": "inferred",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "three_quarter",
+        "collar": "round",
+        "sabai_count": 0,
+        "shoulder_bare": false,
+        "belt": false,
+        "front_buttons": 5,
+        "joined_top_skirt": false,
+        "front_pleats_hanging_panel": false,
+        "beaded_bodice": false,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": false,
+        "textile_closeup": {},
+        "colors": [
+          "light purple",
+          "blue",
+          "purple"
+        ],
+        "notes": "Single central complete outfit on a mannequin; button-front top overlaps a separate ankle-length skirt at the waist; no diagonal draped shoulder cloth visible; sleeves cover the shoulders and cuffs end near waist level; no waist belt, sash, beading, trousers, or front pleated hanging panel visible."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 2746,
+        "output_tokens_details": {
+          "reasoning_tokens": 2536
+        },
+        "total_tokens": 4364
+      },
+      "predicted": "Ruean Ton",
+      "candidates": [
+        "Ruean Ton"
+      ],
+      "status": "identified",
+      "evidence": [
+        "three-quarter sleeves",
+        "no sabai"
+      ]
+    },
+    {
+      "no": 75,
+      "blind_id": "item-005",
+      "label": "Ruean Ton",
+      "category": "style",
+      "label_basis": "inferred",
+      "features": {
+        "image_type": "whole_garment",
+        "garment_count": 1,
+        "sleeves": "three_quarter",
+        "collar": "round",
+        "sabai_count": 0,
+        "shoulder_bare": false,
+        "belt": false,
+        "front_buttons": 5,
+        "joined_top_skirt": false,
+        "front_pleats_hanging_panel": false,
+        "beaded_bodice": false,
+        "trousers": false,
+        "waist_sash": false,
+        "cuff_slits": false,
+        "textile_closeup": {},
+        "colors": [
+          "lavender",
+          "dark purple",
+          "teal",
+          "gold"
+        ],
+        "notes": "Single fitted top over patterned skirt on armless mannequin; skirt hem below frame. Sleeve cuffs end well above top hem. No diagonal shoulder cloth visible; gold necklace is neck jewelry, not a sabai. No belt, sash, front pleats, hanging panel, beaded bodice, or cuff slits visible."
+      },
+      "error": null,
+      "attempts": 1,
+      "usage": {
+        "input_tokens": 1618,
+        "input_tokens_details": {
+          "cached_tokens": 0
+        },
+        "output_tokens": 3629,
+        "output_tokens_details": {
+          "reasoning_tokens": 3409
+        },
+        "total_tokens": 5247
+      },
+      "predicted": "Ruean Ton",
+      "candidates": [
+        "Ruean Ton"
+      ],
+      "status": "identified",
+      "evidence": [
+        "three-quarter sleeves",
+        "no sabai"
+      ]
+    }
+  ]
+}

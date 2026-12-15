@@ -1,0 +1,62 @@
+{
+  "blind_validation": false,
+  "date": "2026-12-14",
+  "dino_reference_eligible": false,
+  "evidence_tier": 4,
+  "human_verify": true,
+  "image_included": false,
+  "record_type": "source_table_verification",
+  "rule_action": "Keep uncertain without a lean. Whole-photo sheen, hue, jewelry, sash/insignia, or occasion alone never decides. Even a garment-part-known sinh close-up claiming metal, matmi, plain, or nonmetallic brocade does not force an ID in code until a Tier 1/2/3 primary exclusion is on file; it may be recorded as corroboration for human verification.",
+  "source": "Google search AI summary in Ed screenshot, citing PHAHURAT's commercial guide; not primary, not blind validation, image not included, not Tier 1/DINO",
+  "table_claims": {
+    "Amarin": "evening formal/royal/state; skirt silk brocade with gold or silver thread (yok thong/yok ngoen); ornate jewelry, sashes/insignia",
+    "Chitralada": "daytime semi-formal/formal; skirt plain silk, matmi, or yok dok without metallic thread; subtler jewelry"
+  },
+  "tier_1_exhibit_basis": false,
+  "validation_case": false,
+  "verification": {
+    "ich_department_of_cultural_promotion": {
+      "does_not_say": "No explicit Chitralada metallic exclusion, no matmi in this ICH entry, and no silver-thread Amarin skirt",
+      "supports": "Chitralada daytime, plain silk with border or all-over yok dok, no insignia required; Amarin evening, yok silk mixed with gold or full gold brocade, insignia in specified royal ceremony",
+      "tier": 3,
+      "url": "https://www.ich-thailand.org/heritage/detail/65cdc4c33a1da799f48c8017/"
+    },
+    "prd": {
+      "finding": "Chitralada plain silk or bordered yok dok; Amarin yok dok OR gold brocade. That wording overlaps and undercuts a nonmetallic-versus-metallic exclusive rule",
+      "tier": 3,
+      "url": "https://prd.go.th/main/article/64b51e03-0bca-45c8-bf82-e9582597de5c"
+    },
+    "qsds_textile_terminology": {
+      "finding": "Yok may use silver/gold din; yok dok may use coloured silk instead of din. The term yok dok alone does not prove absence of metal",
+      "tier": 3,
+      "url": "https://silkconserve.qsds.go.th/wisdom/silk-identity/b7095259-215c-48c1-912a-cd6d4720cad6"
+    },
+    "qsmt_reporting_secondary": {
+      "finding": "Museum-visit reporting is explicit: Chitralada matmi or yok dok without silver/gold thread, or yok dok without gold din/plain; Amarin silver/gold brocade. No QSMT primary text stating this was retrieved, so it is not promoted to Tier 3. One report also allows Amarin day and night, conflicting with a strict evening-only table",
+      "tier": 4,
+      "urls": [
+        "https://www.adayoffthailand.com/2026/11/29/queensirikitmuseum/",
+        "https://today.line.me/th/v3/article/XYLvkrm"
+      ]
+    },
+    "sacit": "Tier 2 exhibit Amarin sheet already on file says gold-thread/full gold brocade and no belt; no Tier 2 Chitralada sheet and no SACIT primary text retrieved for metallic exclusion or silver skirt",
+    "thailand_go_th_nbt_connext": {
+      "finding": "Says Amarin blouse often embroidered with gold or silver din; not a primary statement that the skirt is yok thong/yok ngoen",
+      "tier": 4,
+      "url": "https://thailand.go.th/public/issue-focus-detail/8----3"
+    },
+    "verdict": "unverified as an exclusive deciding rule in Thai primaries retrieved; Google summary also goes beyond its cited PHAHURAT comparison"
+  },
+  "phahurat_direct_page_provenance_gap": {
+    "basis": "Direct PHAHURAT page check supplied Dec 14 2026",
+    "page_actually_says": "Amarinนิยม (commonly/preferably) silk yok with gold mixed in or yok din thong; Chitralada plain silk with border or yok silk all over; same blouse and wrap skirt; occasion and insignia distinctions",
+    "page_does_not_say_in_that_comparison": [
+      "Chitralada without metallic thread",
+      "silver thread / yok ngoen for Amarin",
+      "matmi for Chitralada"
+    ],
+    "gap": "Google search AI summary added or sharpened without-metallic, silver/yok ngoen, and matmi beyond the cited PHAHURAT comparison",
+    "credit_line": "fanpage credit line on the page; commercial/secondary provenance, not a Thai primary source",
+    "effect": "Table cannot be cited even as an accurate summary of PHAHURAT for those three claims; Tier 4 and unverified stands"
+  }
+}

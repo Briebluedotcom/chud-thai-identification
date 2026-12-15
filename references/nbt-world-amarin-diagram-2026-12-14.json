@@ -1,0 +1,50 @@
+{
+  "blind_validation": false,
+  "case_id": "nbt-world-amarin-diagram-2026-12-14",
+  "conflicts_and_care": [
+    "Round neckline here means a round neck base WITH a 2.5 cm standing collar, not Ruean Ton's shallow round neckline with no standing collar. VLM prompt now separates the two.",
+    "Diagram says gold brocade silk bottom, but the earlier Tier 4 NBT Amarin photographed silver-grey; gold hue is not required visually and sheen alone does not prove metal thread.",
+    "Earlier NBT graphic said belt optional versus Tier 2 exhibit sheet no belt. This diagram does not settle it; exhibit hierarchy and belt=false deciding rule remain unchanged.",
+    "Older-wearer Amarin variant (wide round, no standing collar, three-quarter sleeves, Tier 3 ICH) is not what this standard diagram shows; do not read the diagram as excluding it.",
+    "Plain silk top / brocade bottom corroborates existing taxonomy; it does not settle Chitralada vs Amarin from a whole-garment photo alone."
+  ],
+  "date": "2026-12-14",
+  "diagram_details": {
+    "accessories_corroboration_only": "beaded necklace or a traditional chest pendant",
+    "already_counted_characteristics": {
+      "collar": "round neckline fitting closely at the neck base, with a 2.5 cm standing collar",
+      "fabric": "plain silk top; gold brocade silk bottom",
+      "front_buttons": "5 buttons, fabric-covered or metal"
+    },
+    "construction_notes_not_counted": {
+      "cuff_zippers": "sleeve cuffs with concealed zippers (optional)",
+      "hem_and_slits": "ankle-length skirt hem, without back or side slits",
+      "skirt_closure": "ready-to-wear wrap skirt with a side zipper"
+    }
+  },
+  "dino_reference_eligible": false,
+  "evidence_tier": 4,
+  "feature_count": {
+    "after": "unchanged: 13 recorded; 8 decide in code",
+    "before": "12 as first counted + cuff slits = 13 recorded; 8 decide in code",
+    "note": "Zippers, skirt closure, hem/slit absence, button material, and accessories are clearly separated construction/corroboration notes and do not inflate the count."
+  },
+  "image_included": false,
+  "image_note": "Diagram image not copied or redistributed in this pilot; details paraphrased from its labels",
+  "labelled_style": "Amarin",
+  "photo_visibility": {
+    "accessories": "Necklace/pendant may be visible but is removable and shared across formal styles; corroboration only.",
+    "buttons": "Count can be visible; fabric-covered vs metal often is not. Front buttons already counted, corroboration not deciding.",
+    "collar": "Standing band can be visible; exact 2.5 cm and close neck-base fit usually are not measurable from a photo. Collar already counted, corroboration not deciding.",
+    "materials": "Silk fibre and gold/metal thread are not photo-provable without a readable close-up; fabric is already the counted characteristic.",
+    "slits": "Ankle length can be visible, but absence of a back slit cannot be proved from a front photo. Construction note only, not counted.",
+    "zippers": "Concealed cuff zippers and a skirt side zipper are normally invisible, and the cuff zippers are optional. NOT identification characteristics, NOT feature-schema fields, never to be guessed by the VLM."
+  },
+  "role": "labelled diagram reference / corroboration only",
+  "rule_effect": "None. No deciding rule, feature-schema field, DINO reference, or validation count changed.",
+  "source": "NBT World labelled 'CHUD THAI AMARIN' diagram shown by Ed",
+  "tier_1_exhibit_basis": false,
+  "tier_basis": "Tier 4 English secondary graphic (Thai state broadcaster), below Ed's Tier 1 exhibit, Tier 2 exhibit sheets, and Tier 3 Thai primary/scholarly/museum sources",
+  "validation_case": false,
+  "why_not_validation": "The style name and feature labels are printed on the diagram, so there was no blind prediction to score. It is not counted with the validation cases."
+}

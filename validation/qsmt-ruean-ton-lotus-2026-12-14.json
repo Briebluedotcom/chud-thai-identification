@@ -1,0 +1,50 @@
+{
+  "caption_only_not_photo_decidable": {
+    "alternative_skirts": "tubular skirt in cotton, mat mii silk, striped silk, or chok fabric rather than an embroidered hem",
+    "blouse_material": "plain silk",
+    "cuff_slits": "small slits at the cuffs for ease of wear (not resolved in the visible read)",
+    "motif": "pure white lotus bouquet embroidery on the pha nung (tubular skirt)"
+  },
+  "case_id": "qsmt-ruean-ton-lotus-2026-12-14",
+  "confirmed_style_qsmt_spelling": "Thai Ruean Ton",
+  "date": "2026-12-14",
+  "dino_reference_eligible": false,
+  "evidence_tier": 3,
+  "image_included": false,
+  "image_note": "QSMT screenshot shown by Ed; image not copied or redistributed in this pilot",
+  "limits": "Motif name, fibre, and alternative skirt textiles are caption-only; textile is a separate layer and does not decide style alone. Color is context only. One correct external case after the earlier Ruean Ton lean miss; not blind accuracy across styles, and Ember/DINO still have not run.",
+  "match": true,
+  "predicted_style_pilot_spelling": "Ruean Ton",
+  "role": "external museum validation only",
+  "rule_input_visible_only": {
+    "belt": false,
+    "collar": "round",
+    "front_buttons": 5,
+    "garment_count": 1,
+    "image_type": "whole_garment",
+    "joined_top_skirt": false,
+    "notes": "Visible features only; separate plain top and embroidered-hem sinh; no readable textile close-up supplied",
+    "sabai_count": 0,
+    "sleeves": "three_quarter"
+  },
+  "rule_output": {
+    "evidence": [
+      "three-quarter sleeves",
+      "no sabai"
+    ],
+    "status": "identified",
+    "style": "Ruean Ton",
+    "textile": "unknown - no readable close-up supplied"
+  },
+  "source": "Queen Sirikit Museum of Textiles (QSMT), confirmed by Ed",
+  "tier_1_exhibit_basis": false,
+  "visible_features": [
+    "round neckline",
+    "five front buttons",
+    "three-quarter sleeves",
+    "separate plain top",
+    "embroidered-hem sinh",
+    "no belt",
+    "no sabai"
+  ]
+}

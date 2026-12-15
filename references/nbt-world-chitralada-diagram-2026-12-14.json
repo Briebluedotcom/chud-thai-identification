@@ -1,0 +1,55 @@
+{
+  "blind_validation": false,
+  "case_id": "nbt-world-chitralada-diagram-2026-12-14",
+  "comparison_with_amarin_diagram": {
+    "accessories": "Chitralada beaded necklace or short choker; Amarin beaded necklace or traditional chest pendant. Removable and overlapping; corroboration only.",
+    "construction": "Essentially identical in the two Tier 4 NBT diagrams: round neck close at the base with a 2.5 cm standing collar, 5 fabric-covered/metal buttons, optional concealed cuff zippers, ankle-length hem without back/side slits. Skirt-zipper wording varies (Amarin ready-to-wear wrap with side zipper; Chitralada side or concealed zipper inside the overlap), but it is invisible either way and not an identification feature.",
+    "diagram_fabric_options": {
+      "amarin": "plain silk top; gold brocade silk bottom",
+      "chitralada": "brocade silk or plain silk top; brocade silk, plain silk, or mudmee silk bottom"
+    },
+    "overlap": "Plain top + brocade sinh is allowed by both diagrams and is undecidable without proving sinh metal thread and/or reliable occasion context. Even metal brocade alone is not forced to Amarin in current rules, because higher-tier Chitralada notes also allow yok/yok dok and a photo close-up does not prove occasion."
+  },
+  "corroboration_assessment": {
+    "brocade_top": "Corroboration at most, not deciding. Tier 4 lists Chitralada top brocade/plain and Amarin top plain, but Tier 2 Amarin sheet on file says luxurious gold-thread/full gold brocade without clearly limiting brocade to the sinh, and Tier 3 Chitralada yok dok wording is not part-specific enough in the pilot notes. Tier 4 alone cannot exclude Amarin.",
+    "mudmee_sinh": "Strongest corroboration of the three, still not deciding in code. Tier 3 Ministry detail on file allows a Chitralada yok/mudmee sinh and Tier 2 describes Amarin as gold-thread/full gold brocade, but there is no Tier 2 Chitralada sheet, no explicit higher-tier 'Amarin never mudmee' exclusion on file, and textile_closeup does not record garment part or absence of metal brocade. A readable, explicitly sinh mudmee close-up may be reported to a human as Chitralada corroboration, without a forced ID or lean field.",
+    "plain_sinh": "Weak corroboration only, not deciding. Plain-silk bottom is explicit in this Tier 4 diagram; the Tier 3 pilot note ('plain silk with border or yok dok; sinh yok/mudmee') is ambiguous about whether plain describes the sinh. Plain weave in an unlocated close-up cannot force Chitralada.",
+    "rule": "All remain uncertain Chitralada/Amarin in code unless reliable context/label settles it. Tier 4 does not override Tier 1 exhibit rows or Tier 2/3 sources."
+  },
+  "date": "2026-12-14",
+  "diagram_details": {
+    "accessories_corroboration_only": "beaded necklace or a short choker necklace",
+    "already_counted_characteristics": {
+      "collar": "round neck fitting closely at the neck base, with a 2.5 cm standing collar",
+      "fabric": "top brocade silk or plain silk; bottom brocade silk, plain silk, or mudmee silk",
+      "front_buttons": "5 buttonholes with fabric-covered buttons or metal buttons"
+    },
+    "construction_notes_not_counted": {
+      "cuff_zippers": "sleeve cuffs with concealed zippers (optional)",
+      "hem_and_slits": "ankle-length skirt hem, without back or side slits",
+      "skirt_closure": "side zipper or concealed zipper inside the skirt overlap"
+    }
+  },
+  "dino_reference_eligible": false,
+  "evidence_tier": 4,
+  "feature_count": {
+    "after": "unchanged: 13 recorded; 8 decide in code",
+    "before": "13 recorded; 8 decide in code",
+    "note": "Invisible zippers, skirt closure, hem/slit absence, button material, and accessories do not inflate the count."
+  },
+  "higher_tiers_on_file": {
+    "tier_1": "Ed labelled Chitralada #47/#50/#53 and Amarin #2/#9; #13/#15/#16/#22/#23 remain uncertain",
+    "tier_2": "Amarin QR sheet read: Chitralada-like but luxurious gold-thread/full gold brocade, separate, no belt, standing collar, long sleeves, five buttons, ankle skirt no slit, evening/formal. No Chitralada sheet read.",
+    "tier_3": "Ministry detail in taxonomy: Chitralada about 2.5 cm standing collar, plain silk with border or yok dok, sinh yok/mudmee, no back/side slit; ICH button count unresolved. Amarin evening gold-mixed/full gold brocade, older-wearer variant."
+  },
+  "image_included": false,
+  "image_note": "Diagram image not copied or redistributed in this pilot; details paraphrased from its labels",
+  "labelled_style": "Chitralada",
+  "role": "labelled diagram reference / corroboration only",
+  "rule_effect": "No deciding rule changed. Mudmee, plain, or metallic-brocade close-ups in the long-sleeve/no-sabai/no-belt case stay uncertain Chitralada/Amarin without a lean.",
+  "source": "NBT World labelled 'CHUD THAI CHITRALADA' diagram shown by Ed",
+  "tier_1_exhibit_basis": false,
+  "tier_basis": "Tier 4 English secondary graphic (Thai state broadcaster), below Ed's Tier 1 exhibit, Tier 2 exhibit sheets, and Tier 3 Thai primary/scholarly/museum sources",
+  "validation_case": false,
+  "why_not_validation": "The style name and feature labels are printed on the diagram, so there was no blind prediction to score."
+}

@@ -1,0 +1,513 @@
+{
+  "mode": "evidence-derived sanity, NOT blind accuracy",
+  "n": 38,
+  "decided": 27,
+  "uncertain": 11,
+  "decided_matching_label": 27,
+  "by_label_basis": {
+    "labelled": 11,
+    "inferred": 21,
+    "uncertain": 6
+  },
+  "exhibit_conflicts": [],
+  "rows": [
+    {
+      "no": 7,
+      "label": "Dusit",
+      "category": "style",
+      "label_basis": "inferred",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Dusit",
+      "candidates": [
+        "Dusit"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 8,
+      "label": "Chakri",
+      "category": "style",
+      "label_basis": "labelled",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Chakri",
+      "candidates": [
+        "Chakri"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 9,
+      "label": "Amarin",
+      "category": "style",
+      "label_basis": "labelled",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": null,
+      "candidates": [
+        "Chitralada",
+        "Amarin"
+      ],
+      "status": "uncertain"
+    },
+    {
+      "no": 10,
+      "label": "Boromphiman",
+      "category": "style",
+      "label_basis": "inferred",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Boromphiman",
+      "candidates": [
+        "Boromphiman"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 11,
+      "label": "Siwalai",
+      "category": "style",
+      "label_basis": "inferred",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Siwalai",
+      "candidates": [
+        "Siwalai"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 12,
+      "label": "Siwalai",
+      "category": "style",
+      "label_basis": "inferred",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Siwalai",
+      "candidates": [
+        "Siwalai"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 13,
+      "label": "Chitralada vs Amarin",
+      "category": "uncertain",
+      "label_basis": "uncertain",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": null,
+      "candidates": [
+        "Chitralada",
+        "Amarin"
+      ],
+      "status": "uncertain"
+    },
+    {
+      "no": 15,
+      "label": "Chitralada vs Amarin",
+      "category": "uncertain",
+      "label_basis": "uncertain",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": null,
+      "candidates": [
+        "Chitralada",
+        "Amarin"
+      ],
+      "status": "uncertain"
+    },
+    {
+      "no": 16,
+      "label": "Chitralada vs Amarin",
+      "category": "uncertain",
+      "label_basis": "uncertain",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": null,
+      "candidates": [
+        "Chitralada",
+        "Amarin"
+      ],
+      "status": "uncertain"
+    },
+    {
+      "no": 18,
+      "label": "Boromphiman",
+      "category": "style",
+      "label_basis": "inferred",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Boromphiman",
+      "candidates": [
+        "Boromphiman"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 19,
+      "label": "Suea Phra Ratchathan long-sleeve",
+      "category": "mens",
+      "label_basis": "inferred",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Suea Phra Ratchathan long-sleeve",
+      "candidates": [
+        "Suea Phra Ratchathan long-sleeve"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 20,
+      "label": "Suea Phra Ratchathan short-sleeve",
+      "category": "mens",
+      "label_basis": "inferred",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Suea Phra Ratchathan short-sleeve",
+      "candidates": [
+        "Suea Phra Ratchathan short-sleeve"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 22,
+      "label": "Chitralada vs Amarin",
+      "category": "uncertain",
+      "label_basis": "uncertain",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": null,
+      "candidates": [
+        "Chitralada",
+        "Amarin"
+      ],
+      "status": "uncertain"
+    },
+    {
+      "no": 23,
+      "label": "Chitralada vs Amarin",
+      "category": "uncertain",
+      "label_basis": "uncertain",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": null,
+      "candidates": [
+        "Chitralada",
+        "Amarin"
+      ],
+      "status": "uncertain"
+    },
+    {
+      "no": 24,
+      "label": "Suea Phra Ratchathan long-sleeve+sash",
+      "category": "mens",
+      "label_basis": "inferred",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Suea Phra Ratchathan long-sleeve+sash",
+      "candidates": [
+        "Suea Phra Ratchathan long-sleeve+sash"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 26,
+      "label": "Suea Phra Ratchathan long-sleeve+sash",
+      "category": "mens",
+      "label_basis": "inferred",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Suea Phra Ratchathan long-sleeve+sash",
+      "candidates": [
+        "Suea Phra Ratchathan long-sleeve+sash"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 27,
+      "label": "Suea Phra Ratchathan long-sleeve+sash",
+      "category": "mens",
+      "label_basis": "inferred",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Suea Phra Ratchathan long-sleeve+sash",
+      "candidates": [
+        "Suea Phra Ratchathan long-sleeve+sash"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 28,
+      "label": "Siwalai",
+      "category": "style",
+      "label_basis": "labelled",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Siwalai",
+      "candidates": [
+        "Siwalai"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 30,
+      "label": "Siwalai",
+      "category": "style",
+      "label_basis": "labelled",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Siwalai",
+      "candidates": [
+        "Siwalai"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 32,
+      "label": "Siwalai",
+      "category": "style",
+      "label_basis": "labelled",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Siwalai",
+      "candidates": [
+        "Siwalai"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 35,
+      "label": "Chakkraphat",
+      "category": "style",
+      "label_basis": "inferred",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Chakkraphat",
+      "candidates": [
+        "Chakkraphat"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 36,
+      "label": "Chakkraphat",
+      "category": "style",
+      "label_basis": "inferred",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Chakkraphat",
+      "candidates": [
+        "Chakkraphat"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 37,
+      "label": "Chakkraphat",
+      "category": "style",
+      "label_basis": "inferred",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Chakkraphat",
+      "candidates": [
+        "Chakkraphat"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 39,
+      "label": "Chakkraphat",
+      "category": "style",
+      "label_basis": "inferred",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Chakkraphat",
+      "candidates": [
+        "Chakkraphat"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 40,
+      "label": "Chakkraphat",
+      "category": "style",
+      "label_basis": "inferred",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Chakkraphat",
+      "candidates": [
+        "Chakkraphat"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 44,
+      "label": "mixed group",
+      "category": "uncertain",
+      "label_basis": "uncertain",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": null,
+      "candidates": [],
+      "status": "uncertain"
+    },
+    {
+      "no": 45,
+      "label": "Chakri",
+      "category": "style",
+      "label_basis": "inferred",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Chakri",
+      "candidates": [
+        "Chakri"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 47,
+      "label": "Chitralada",
+      "category": "style",
+      "label_basis": "labelled",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": null,
+      "candidates": [
+        "Chitralada",
+        "Amarin",
+        "Boromphiman"
+      ],
+      "status": "uncertain"
+    },
+    {
+      "no": 48,
+      "label": "Chakri",
+      "category": "style",
+      "label_basis": "inferred",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Chakri",
+      "candidates": [
+        "Chakri"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 50,
+      "label": "Chitralada",
+      "category": "style",
+      "label_basis": "labelled",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": null,
+      "candidates": [
+        "Chitralada",
+        "Amarin",
+        "Boromphiman"
+      ],
+      "status": "uncertain"
+    },
+    {
+      "no": 57,
+      "label": "Dusit",
+      "category": "style",
+      "label_basis": "labelled",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Dusit",
+      "candidates": [
+        "Dusit"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 61,
+      "label": "Dusit",
+      "category": "style",
+      "label_basis": "labelled",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Dusit",
+      "candidates": [
+        "Dusit"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 65,
+      "label": "Siwalai",
+      "category": "style",
+      "label_basis": "inferred",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Siwalai",
+      "candidates": [
+        "Siwalai"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 68,
+      "label": "Siwalai",
+      "category": "style",
+      "label_basis": "inferred",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Siwalai",
+      "candidates": [
+        "Siwalai"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 70,
+      "label": "Boromphiman",
+      "category": "style",
+      "label_basis": "labelled",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": null,
+      "candidates": [],
+      "status": "uncertain"
+    },
+    {
+      "no": 73,
+      "label": "Boromphiman",
+      "category": "style",
+      "label_basis": "labelled",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": null,
+      "candidates": [],
+      "status": "uncertain"
+    },
+    {
+      "no": 74,
+      "label": "Ruean Ton",
+      "category": "style",
+      "label_basis": "inferred",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Ruean Ton",
+      "candidates": [
+        "Ruean Ton"
+      ],
+      "status": "identified"
+    },
+    {
+      "no": 75,
+      "label": "Ruean Ton",
+      "category": "style",
+      "label_basis": "inferred",
+      "evidence_tier": 1,
+      "exhibit_conflict": false,
+      "predicted": "Ruean Ton",
+      "candidates": [
+        "Ruean Ton"
+      ],
+      "status": "identified"
+    }
+  ]
+}

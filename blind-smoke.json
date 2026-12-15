@@ -1,0 +1,41 @@
+[
+  {
+    "id": "item-001",
+    "attempts": 1,
+    "usage": {
+      "input_tokens": 1618,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 2746,
+      "output_tokens_details": {
+        "reasoning_tokens": 2536
+      },
+      "total_tokens": 4364
+    },
+    "model_returned": "muse-ember-1.0",
+    "features": {
+      "image_type": "whole_garment",
+      "garment_count": 1,
+      "sleeves": "three_quarter",
+      "collar": "round",
+      "sabai_count": 0,
+      "shoulder_bare": false,
+      "belt": false,
+      "front_buttons": 5,
+      "joined_top_skirt": false,
+      "front_pleats_hanging_panel": false,
+      "beaded_bodice": false,
+      "trousers": false,
+      "waist_sash": false,
+      "cuff_slits": false,
+      "textile_closeup": {},
+      "colors": [
+        "light purple",
+        "blue",
+        "purple"
+      ],
+      "notes": "Single central complete outfit on a mannequin; button-front top overlaps a separate ankle-length skirt at the waist; no diagonal draped shoulder cloth visible; sleeves cover the shoulders and cuffs end near waist level; no waist belt, sash, beading, trousers, or front pleated hanging panel visible."
+    }
+  }
+]

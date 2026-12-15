@@ -1,0 +1,47 @@
+[
+  {
+    "id": "item-001",
+    "attempts": 1,
+    "usage": {
+      "input_tokens": 1882,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 6090,
+      "output_tokens_details": {
+        "reasoning_tokens": 5823
+      },
+      "total_tokens": 7972
+    },
+    "model_returned": "muse-ember-1.1",
+    "features": {
+      "image_type": "whole_garment",
+      "garment_count": 1,
+      "sleeves": "ambiguous",
+      "collar": "round",
+      "sabai_count": 0,
+      "shoulder_bare": false,
+      "belt": false,
+      "front_buttons": 5,
+      "joined_top_skirt": false,
+      "front_pleats_hanging_panel": false,
+      "beaded_bodice": false,
+      "trousers": false,
+      "waist_sash": false,
+      "cuff_slits": false,
+      "cuff_position": "at_or_near_waist",
+      "pleated_cloth_beneath_outer_sabai": false,
+      "visible_limits": [
+        "armless mannequin; wrist landmark not visible",
+        "back not visible"
+      ],
+      "textile_closeup": {},
+      "colors": [
+        "lavender",
+        "blue",
+        "purple"
+      ],
+      "notes": "Single central garment on armless mannequin with full hem visible. Shallow round neckline with no standing band. Five visible front buttons. Shoulders covered and no diagonal shoulder cloth edge seen across the bodice. Top and skirt are separate at the waist. No pleats or hanging panel, beading, belt, waist sash, or trousers visible. Sleeve cuffs end at or near waist level; without a wrist landmark, long versus three-quarter length is ambiguous. No cuff slits visible."
+    }
+  }
+]

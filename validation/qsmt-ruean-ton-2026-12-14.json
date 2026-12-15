@@ -1,0 +1,95 @@
+{
+  "caption_only_not_photo_decidable": {
+    "blouse_material": "plain Thai silk",
+    "cuff_slits_purpose": "small slits at the cuffs to allow greater ease of movement",
+    "formality": "most informal of the Eight Styles, commonly worn on informal occasions",
+    "skirt": "tubular skirt embroidered with a stylised Feuang-Uba (hanging floral garland) motif in silk threads of various colours"
+  },
+  "case_id": "qsmt-ruean-ton-2026-12-14",
+  "confirmed_style_qsmt_spelling": "Thai Ruean Ton",
+  "date": "2026-12-14",
+  "dino_reference_eligible": false,
+  "evidence_tier": 3,
+  "image_included": false,
+  "image_note": "QSMT screenshot shown by Ed; image not copied or redistributed in this pilot",
+  "limits": "One external lean miss. The corrected rule keeps the true style possible; it does not identify it blind. Motif, fibre, and formality are caption-only. Color is context only.",
+  "match": false,
+  "outcome": "lean miss - NOT a correct identification",
+  "predicted": "uncertain, leaning Chitralada",
+  "predicted_style_pilot_spelling": null,
+  "prediction_given_to_ed": "Uncertain leaning Chitralada: long-looking sleeves, five buttons, separate top and sinh, no sabai, no belt, plain purple with patterned hem, not gold brocade. Caveat: collar looks round, not 2.5 cm standing; if the sleeves are actually three-quarter, it is Ruean Ton.",
+  "role": "external museum validation only",
+  "rule_input_confirmed_features": {
+    "belt": false,
+    "collar": "round",
+    "cuff_slits": true,
+    "front_buttons": 5,
+    "garment_count": 1,
+    "image_type": "whole_garment",
+    "joined_top_skirt": false,
+    "notes": "Post-caption confirmed construction; a rule check, not a blind identification",
+    "sabai_count": 0,
+    "sleeves": "three_quarter"
+  },
+  "rule_input_visible_only_corrected_ambiguous": {
+    "belt": false,
+    "collar": "round",
+    "front_buttons": 5,
+    "garment_count": 1,
+    "image_type": "whole_garment",
+    "joined_top_skirt": false,
+    "notes": "Same visible photo, sleeve length honestly ambiguous on armless mannequin",
+    "sabai_count": 0,
+    "sleeves": "ambiguous"
+  },
+  "rule_input_visible_only_original": {
+    "belt": false,
+    "collar": "round",
+    "front_buttons": 5,
+    "garment_count": 1,
+    "image_type": "whole_garment",
+    "joined_top_skirt": false,
+    "notes": "As first read; sleeve length overcalled as long, no readable textile close-up",
+    "sabai_count": 0,
+    "sleeves": "long"
+  },
+  "rule_output_confirmed_features": {
+    "note": "Does not count as a correct blind identification",
+    "status": "identified",
+    "style": "Ruean Ton"
+  },
+  "rule_output_corrected_ambiguous": {
+    "candidates": [
+      "Ruean Ton",
+      "Chitralada",
+      "Amarin"
+    ],
+    "status": "uncertain",
+    "style": null
+  },
+  "rule_output_original": {
+    "candidates": [
+      "Chitralada",
+      "Amarin"
+    ],
+    "note": "True style Ruean Ton was excluded - the failure",
+    "status": "uncertain",
+    "style": null
+  },
+  "source": "Queen Sirikit Museum of Textiles (QSMT), confirmed by Ed",
+  "tier_1_exhibit_basis": false,
+  "visible_features": [
+    "sleeves that looked long on an armless mannequin",
+    "round neckline",
+    "five front buttons",
+    "separate top and sinh",
+    "no sabai",
+    "no belt",
+    "plain purple with patterned hem, not gold brocade"
+  ],
+  "vision_model_trap": {
+    "action": "Recorded in the Ember VLM prompt; rules now keep Ruean Ton in the uncertain candidates.",
+    "interpretation": "Ambiguous sleeve length must stay ambiguous/unknown, never long by default; cuff vs waist/hip is only cautious evidence. Round neckline points toward Ruean Ton.",
+    "trap": "Armless mannequin gives no wrist landmark; three-quarter sleeves can look long against a cropped jacket."
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "caption_only_not_photo_decidable": {
+    "decorations": "official royal decorations for royal ceremonies, e.g. King's birthday military parade",
+    "fabric": "luxurious yok silk, frequently woven with gold threads or made entirely of gold brocade",
+    "name_origin": "Amarin Winitchai Throne Hall, Grand Palace",
+    "occasion": "evening ceremonial attire; formal evening receptions, theatre, royal ceremonies",
+    "older_wearer": "wide round neckline without standing collar and three-quarter sleeves",
+    "structure": "matching blouse and sinh; belt optional in this graphic"
+  },
+  "case_id": "nbt-world-amarin-2026-12-14",
+  "confirmed_style_source_spelling": "Thai Amarin (Amarin Winitchai Throne Hall graphic)",
+  "conflicts_and_lessons": {
+    "belt_conflict": "NBT World says belt optional; Tier 2 exhibit QR sheet read Dec 14 says no belt. FLAGGED ONLY: exhibit hierarchy stands, taxonomy Amarin belt=false and the deciding rule are unchanged pending Ed/source checking.",
+    "insignia": "Brooch/insignia/royal decorations corroborate formality only; not a deciding rule.",
+    "silver_grey": "This confirmed Amarin photographs silver-grey; gold color is NOT required visually for metallic/yok brocade. Color stays context, never a style identifier, and sheen alone does not prove metal thread without a readable close-up."
+  },
+  "date": "2026-12-14",
+  "dino_reference_eligible": false,
+  "evidence_tier": 4,
+  "image_included": false,
+  "image_note": "NBT World image/graphic shown by Ed; image not copied or redistributed in this pilot",
+  "limits": "One Tier 4 external lean miss. Uncertain was the right status; the Chitralada lean was wrong. Fabric fibre/metal, occasion, and belt-optional claim are graphic-only.",
+  "match": false,
+  "outcome": "lean miss - NOT a correct identification; uncertain candidates included Amarin",
+  "predicted": "uncertain, leaning Chitralada",
+  "predicted_style_pilot_spelling": null,
+  "prediction_given_to_ed": "Uncertain, leaning Chitralada. Clear standing collar, sleeves to the wrist, five buttons, separate top and brocade sinh, no sabai or belt. Grey-silver, subdued, no obvious gold brocade. Caveat: if that sinh is metal-thread, Amarin comes back in; photo alone cannot prove it.",
+  "role": "external validation only",
+  "rule_input_visible_only": {
+    "belt": false,
+    "collar": "standing",
+    "colors": [
+      "grey",
+      "silver"
+    ],
+    "front_buttons": 5,
+    "garment_count": 1,
+    "image_type": "whole_garment",
+    "joined_top_skirt": false,
+    "notes": "Brooch/insignia visible, corroboration only; no readable textile close-up, metal thread not photo-provable",
+    "sabai_count": 0,
+    "sleeves": "long"
+  },
+  "rule_output_visible_only": {
+    "candidates": [
+      "Chitralada",
+      "Amarin"
+    ],
+    "note": "True style was among candidates, unlike the Ruean Ton lean miss; only the lean was wrong",
+    "status": "uncertain",
+    "style": null
+  },
+  "source": "NBT World English graphic shown by Ed (Thai state broadcaster)",
+  "tier_1_exhibit_basis": false,
+  "tier_basis": "Tier 4 English secondary: a Thai state broadcaster, but this is an English-language explanatory graphic, not a Thai primary/scholarly/museum source (Tier 3) and not Ed's exhibit or its sheets. Reliable enough for external validation; it cannot override Tier 1/Tier 2.",
+  "visible_features": [
+    "clear standing collar",
+    "long sleeves to the wrist",
+    "five front buttons",
+    "separate blouse and sinh",
+    "no sabai",
+    "no belt",
+    "grey-silver brocade-look sinh with border, no obvious gold color",
+    "brooch/insignia on chest (corroboration only)"
+  ],
+  "vision_model_trap": {
+    "action": "Recorded in the Ember VLM prompt; rules already keep Chitralada/Amarin uncertain and were not changed on belt.",
+    "interpretation": "Metallic brocade may photograph silver, grey, or subdued; report raised_metallic_brocade only from a readable close-up, regardless of hue, and leave it unset when sheen is ambiguous",
+    "trap": "Requiring gold color before reporting metallic brocade, or leaning Chitralada because a sinh is grey-silver"
+  }
+}

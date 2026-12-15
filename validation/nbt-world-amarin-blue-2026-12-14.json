@@ -1,0 +1,57 @@
+{
+  "case_id": "nbt-world-amarin-blue-2026-12-14",
+  "confirmed_style_source_spelling": "Amarin (Ed: 'All amarin.')",
+  "date": "2026-12-14",
+  "dino_reference_eligible": false,
+  "evidence_tier": 4,
+  "image_included": false,
+  "image_note": "NBT World image shown by Ed; not copied or redistributed",
+  "lessons": {
+    "color": "Color and sheen are context/ambiguity only, never a lean.",
+    "no_lean": "Do not lean Chitralada from a subdued palette, plain top, or non-gold hue. Amarin's top is plain silk per the NBT diagram; the distinction is sinh metal brocade and/or occasion, often unprovable from a whole-garment photo. Output uncertain without a lean unless a readable close-up or reliable context settles it."
+  },
+  "limits": "One Tier 4 external lean miss. Sinh fibre/metal and occasion not established from photo.",
+  "match": false,
+  "outcome": "lean miss - NOT a correct identification; uncertain candidates included Amarin",
+  "predicted": "uncertain Chitralada/Amarin, leaning Chitralada",
+  "predicted_style_pilot_spelling": null,
+  "prediction_given_to_ed": "Same hard pair: uncertain Chitralada/Amarin, leaning Chitralada. Standing collar, long sleeves, five buttons, no belt or sabai, plain blue top. The sinh's silver border could be metal thread, so I won't call it outright.",
+  "role": "external validation only",
+  "rule_input_visible_only": {
+    "belt": false,
+    "collar": "standing",
+    "colors": [
+      "blue",
+      "silver"
+    ],
+    "front_buttons": 5,
+    "garment_count": 1,
+    "image_type": "whole_garment",
+    "joined_top_skirt": false,
+    "notes": "Plain blue top, silver-border sinh; no readable textile close-up or occasion context; metal thread not photo-provable",
+    "sabai_count": 0,
+    "sleeves": "long"
+  },
+  "rule_output_visible_only": {
+    "candidates": [
+      "Chitralada",
+      "Amarin"
+    ],
+    "lean": null,
+    "note": "True style among candidates; correct output is uncertain without a lean",
+    "status": "uncertain",
+    "style": null
+  },
+  "source": "NBT World photo shown by Ed; Ed confirmed 'All amarin.'",
+  "tier_1_exhibit_basis": false,
+  "tier_basis": "Tier 4 English secondary / NBT World photo; not Thai primary/museum, not Ed's exhibit or sheets",
+  "visible_features": [
+    "standing collar",
+    "long sleeves",
+    "five front buttons",
+    "no belt",
+    "no sabai",
+    "plain blue top",
+    "patterned sinh with silver border"
+  ]
+}

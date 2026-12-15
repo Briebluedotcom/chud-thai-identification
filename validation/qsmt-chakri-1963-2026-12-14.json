@@ -1,0 +1,54 @@
+{
+  "case_id": "qsmt-chakri-1963-2026-12-14",
+  "date": "2026-12-14",
+  "source": "Queen Sirikit Museum of Textiles (QSMT), confirmed by Ed",
+  "role": "external museum validation only",
+  "evidence_tier": 3,
+  "tier_1_exhibit_basis": false,
+  "dino_reference_eligible": false,
+  "image_included": false,
+  "image_note": "QSMT screenshot shown by Ed; image not copied or redistributed in this pilot",
+  "predicted_style_pilot_spelling": "Chakri",
+  "confirmed_style_qsmt_spelling": "Thai Chakri",
+  "match": true,
+  "visible_features": [
+    "one plain sabai",
+    "one shoulder bare",
+    "no sleeves",
+    "belt",
+    "front-pleated sinh",
+    "no embroidered saphak over the sabai"
+  ],
+  "rule_input_visible_only": {
+    "image_type": "whole_garment",
+    "garment_count": 1,
+    "sleeves": "none",
+    "sabai_count": 1,
+    "shoulder_bare": true,
+    "belt": true,
+    "front_pleats_hanging_panel": true,
+    "notes": "Visible features only; one plain sabai, no embroidered saphak over it, no readable textile close-up supplied"
+  },
+  "rule_output": {
+    "style": "Chakri",
+    "status": "identified",
+    "evidence": [
+      "one sabai",
+      "one shoulder bare"
+    ],
+    "textile": "unknown - no readable close-up supplied"
+  },
+  "caption_only_not_photo_decidable": {
+    "wearer": "Her Majesty Queen Sirikit The Queen Mother",
+    "date_worn": "31 May 1963",
+    "occasion": "official visit to Japan",
+    "motif": "Pikul flower",
+    "material": "silk and metal-thread brocade"
+  },
+  "date_flag": {
+    "flag": "QSMT dates this Chakri as worn 31 May 1963, before both chronologies left unresolved in taxonomy.json: '8 styles fixed 1964 vs developed 1964-66'.",
+    "careful_reading": "This one dated garment does not by itself prove the eight-style system, or the name Chakri for it, was formalized by 1963. Possibilities left open: the garment predates codification, QSMT classifies it under the later style name, or the 1964 / 1964-66 wording refers to fixing or naming the set rather than first making or wearing every form.",
+    "action": "Flagged for source checking only. Taxonomy chronology and the unresolved entry are unchanged; history not rewritten from a single caption."
+  },
+  "limits": "Wearer, date, occasion, motif name, and fibre/metal-thread composition cannot be decided from this photo alone. Color is context only. One external case validates the one-sabai-plus-bare-shoulder rule; it is not blind accuracy across styles."
+}

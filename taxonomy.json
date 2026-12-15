@@ -1,0 +1,366 @@
+{
+  "version": "0.2.0-exhibit-basis-2026-12-14",
+  "principle": "Whole garment decides style. Close-up proves weave only. A scrap alone is unverifiable. Uncertain stays uncertain.",
+  "branches": {
+    "royal_womens": [
+      "Ruean Ton",
+      "Chitralada",
+      "Amarin",
+      "Boromphiman",
+      "Dusit",
+      "Chakri",
+      "Siwalai",
+      "Chakkraphat"
+    ],
+    "royal_mens": [
+      "Suea Phra Ratchathan short-sleeve",
+      "Suea Phra Ratchathan long-sleeve",
+      "Suea Phra Ratchathan long-sleeve+sash"
+    ],
+    "regional_stub": [
+      "Lanna",
+      "Isan",
+      "Central",
+      "Southern",
+      "historical"
+    ],
+    "hill_tribe_stub": [
+      "Karen",
+      "Hmong",
+      "Mien",
+      "Lahu",
+      "Lisu",
+      "Akha",
+      "Lua",
+      "Tin",
+      "Khmu",
+      "Mlabri"
+    ]
+  },
+  "styles": {
+    "Ruean Ton": {
+      "sleeves": "three_quarter",
+      "collar": "shallow round, no standing collar",
+      "front_buttons": 5,
+      "sabai": 0,
+      "belt": false,
+      "joined": false,
+      "note": "ICH Thai: separate, ankle wrap sinh, cotton/silk stripes or plain with border; no slit in Ministry detail",
+      "provenance": {
+        "labelled_exhibit": [
+          56
+        ],
+        "inferred_exhibit": [
+          74,
+          75
+        ],
+        "uncertain_exhibit": [],
+        "sheets": "legible exhibit screenshot #56",
+        "articles": "Tier 3 Thai, then Tier 4 English; never override labelled exhibit"
+      },
+      "cuff_slits": true,
+      "cuff_slits_basis": "Tier 3 QSMT caption confirmed by Ed Dec 14 2026: small slits at the cuffs for ease of movement; corroboration only, not a deciding rule. Cuff slits are not a skirt slit.",
+      "skirt_textiles_corroboration": [
+        "embroidered hem",
+        "cotton",
+        "mat mii silk (mudmee)",
+        "striped silk",
+        "chok (jok)"
+      ],
+      "skirt_textiles_basis": "Tier 3 QSMT caption confirmed by Ed Dec 14 2026: pha nung may be cotton, mat mii silk, striped silk, or chok fabric rather than an embroidered hem; textile is a separate layer, corroboration only, not a deciding rule alone."
+    },
+    "Chitralada": {
+      "sleeves": "long",
+      "collar": "round with slight standing collar, about 2.5 cm in Ministry detail",
+      "sabai": 0,
+      "belt": false,
+      "joined": false,
+      "note": "daytime; plain silk with border or yok dok; sinh yok/mudmee in Ministry detail, no back/side slit; button count not stated by ICH",
+      "provenance": {
+        "labelled_exhibit": [
+          47,
+          50,
+          53
+        ],
+        "inferred_exhibit": [],
+        "uncertain_exhibit": [],
+        "sheets": "no sheet read; Tier 3 fills gaps",
+        "articles": "Tier 3 Thai, then Tier 4 English; never override labelled exhibit"
+      },
+      "diagram_corroboration_tier4": {
+        "source": "NBT World labelled Chitralada diagram shown by Ed Dec 14 2026; Tier 4, not blind validation, image not included, not DINO",
+        "already_counted": "round neck close at base with 2.5 cm standing collar; 5 fabric-covered/metal buttons; top brocade/plain silk, bottom brocade/plain/mudmee silk (collar/buttons/fabric already counted)",
+        "construction_notes_not_counted": "optional concealed cuff zippers; side/concealed zipper inside skirt overlap; ankle hem without back/side slits. Normally invisible, so NOT identification characteristics and not feature-schema fields.",
+        "accessories": "beaded necklace or short choker; corroboration only",
+        "comparison": "Construction essentially identical to filed Tier 4 Amarin diagram. Plain top + brocade sinh overlaps both and is undecidable without metal/occasion context. Readable mudmee sinh is strongest Chitralada corroboration (Tier 3 Ministry allows it), plain sinh weak, brocade top at most corroboration; none decides in code because no Tier 2 Chitralada sheet, no explicit higher-tier exclusions on file, and textile_closeup lacks garment part. Tier 4 never overrides exhibit."
+      }
+    },
+    "Amarin": {
+      "sleeves": "long normally; ICH allows three-quarter for older wearers",
+      "collar": "about 2.5 cm standing normally; ICH allows wide round, no standing collar, for older wearers",
+      "front_buttons": 5,
+      "sabai": 0,
+      "belt": false,
+      "joined": false,
+      "note": "evening, gold-mixed/full gold brocade; no belt",
+      "provenance": {
+        "labelled_exhibit": [
+          2,
+          9
+        ],
+        "inferred_exhibit": [],
+        "uncertain_exhibit": [],
+        "sheets": "Tier 2 QR sheet read",
+        "articles": "Tier 3 Thai, then Tier 4 English; never override labelled exhibit"
+      },
+      "diagram_corroboration_tier4": {
+        "source": "NBT World labelled Amarin diagram shown by Ed Dec 14 2026; Tier 4, not blind validation, image not included, not DINO",
+        "already_counted": "round neck base with 2.5 cm standing collar; 5 fabric-covered/metal buttons; plain silk top, gold brocade silk bottom (collar/buttons/fabric already in the 13 recorded characteristics; fibre/metal not photo-provable)",
+        "construction_notes_not_counted": "optional concealed cuff zippers; ready-to-wear wrap skirt with side zipper; ankle hem without back/side slits. Normally invisible or unprovable from a front photo, so NOT identification characteristics and not feature-schema fields.",
+        "accessories": "beaded necklace or traditional chest pendant; corroboration only",
+        "care": "Round neck base with standing collar is not Ruean Ton's shallow round/no collar. Gold hue not required visually (silver-grey NBT Amarin). Belt-optional conflict remains flagged; Tier 2 no belt stands."
+      }
+    },
+    "Boromphiman": {
+      "sleeves": "long",
+      "collar": "round with standing collar about 2.5 cm",
+      "sabai": 0,
+      "belt": true,
+      "joined": true,
+      "opening": "back OR front (ICH Thai); hidden zip/buttons/hooks in detail",
+      "note": "front pleats + chai phok, Thai belt",
+      "provenance": {
+        "labelled_exhibit": [
+          4,
+          70,
+          72,
+          73
+        ],
+        "inferred_exhibit": [
+          10,
+          18
+        ],
+        "uncertain_exhibit": [],
+        "sheets": "Tier 2 QR sheet read",
+        "articles": "Tier 3 Thai, then Tier 4 English; never override labelled exhibit"
+      }
+    },
+    "Dusit": {
+      "sleeves": "none",
+      "sabai": 0,
+      "belt": true,
+      "beaded_bodice": true,
+      "joined": true,
+      "joined_basis": "Tier 3 QSMT validation 2026-12-14 describes the Thai Dusit as a one-piece ensemble; corroboration only, not a deciding rule and not reliably visible in photos; no SACIT sheet read",
+      "note": "ICH Thai: wide, slightly low front/back neckline, back opening, pearl/bead/sequin embroidery, front-pleated sinh + chai phok + belt",
+      "provenance": {
+        "labelled_exhibit": [
+          6,
+          57,
+          61,
+          62
+        ],
+        "inferred_exhibit": [
+          7
+        ],
+        "uncertain_exhibit": [],
+        "sheets": "no sheet read; Tier 3 fills gaps",
+        "articles": "Tier 3 Thai, then Tier 4 English; never override labelled exhibit"
+      }
+    },
+    "Chakri": {
+      "sabai": 1,
+      "shoulder_bare": true,
+      "belt": true,
+      "note": "sabai sewn in or separate, end down back, front pleats",
+      "provenance": {
+        "labelled_exhibit": [
+          1,
+          8
+        ],
+        "inferred_exhibit": [
+          45,
+          48
+        ],
+        "uncertain_exhibit": [],
+        "sheets": "Tier 2 QR sheet read",
+        "articles": "Tier 3 Thai, then Tier 4 English; never override labelled exhibit"
+      }
+    },
+    "Siwalai": {
+      "sleeves": "long",
+      "sabai": 1,
+      "belt": true,
+      "joined": true,
+      "note": "ICH: round collar, back opening, joined like Boromphiman, embroidered sapak over, no pleated underlayer; collar standing height unresolved",
+      "provenance": {
+        "labelled_exhibit": [
+          5,
+          28,
+          30,
+          32,
+          33,
+          69
+        ],
+        "inferred_exhibit": [
+          11,
+          12,
+          65,
+          68
+        ],
+        "uncertain_exhibit": [],
+        "sheets": "Tier 2 QR sheet read + Tier 1 placard #69",
+        "articles": "Tier 3 Thai, then Tier 4 English; never override labelled exhibit"
+      }
+    },
+    "Chakkraphat": {
+      "sabai": 2,
+      "belt": true,
+      "note": "pleated phrae jeeb inner, contrasting sinh, embroidered sapak outer; belt in Thai PBS/Ministry-derived, not explicit in ICH summary",
+      "provenance": {
+        "labelled_exhibit": [
+          38,
+          49
+        ],
+        "inferred_exhibit": [
+          35,
+          36,
+          37,
+          39,
+          40
+        ],
+        "uncertain_exhibit": [],
+        "sheets": "partly legible exhibit screenshot #38; Tier 3 fills gaps",
+        "articles": "Tier 3 Thai, then Tier 4 English; never override labelled exhibit"
+      }
+    }
+  },
+  "textiles": {
+    "yok": "ยก/ยกดอก raised brocade pattern, often gold/silver; not always supplementary weft in Thai technical usage",
+    "mudmee": "mat mi, Isan weft ikat, feathered edges",
+    "khit": "continuous supplementary weft",
+    "jok": "discontinuous hand-picked supplementary weft; teen jok northern hem",
+    "phrae_wa": "แพรวา Phu Tai Kalasin; khit + jok combined",
+    "plain": "ทอขัด plain weave",
+    "unknown": "no readable close-up"
+  },
+  "color_context": {
+    "sunday": "red",
+    "monday": "yellow",
+    "tuesday": "pink",
+    "wednesday": "green",
+    "thursday": "orange",
+    "friday": "blue",
+    "saturday": "purple",
+    "note": "Day/royal/mourning color is context, never a style identifier.",
+    "wednesday_night": "grey/dark purple in some Thai traditions; daytime green held"
+  },
+  "missing_evidence": [
+    "Dusit SACIT sheet",
+    "Chitralada SACIT sheet",
+    "Chakkraphat fine/Thai sheet",
+    "Ruean Ton original sheet file (Ed screenshot legible)"
+  ],
+  "thai_names": {
+    "Ruean Ton": "เรือนต้น",
+    "Chitralada": "จิตรลดา",
+    "Amarin": "อมรินทร์",
+    "Boromphiman": "บรมพิมาน",
+    "Chakri": "จักรี",
+    "Dusit": "ดุสิต",
+    "Chakkraphat": "จักรพรรดิ (also romanised Chakraphat)",
+    "Siwalai": "ศิวาลัย"
+  },
+  "mens": {
+    "collar_cm": "3.5-4",
+    "front_buttons": 5,
+    "placket_cm": 3.5,
+    "forms": "short; long (4-5 cm cuff facing); long + waist sash tied at wearer's left",
+    "date_conflict": "ICH developed 1979; PRD granted 1980"
+  },
+  "unresolved": [
+    "Siwalai collar standing vs round",
+    "Chitralada button count in ICH",
+    "men 1979 vs 1980",
+    "Siwalai named for throne hall vs garden in sources",
+    "8 styles fixed 1964 vs developed 1964-66"
+  ],
+  "evidence_hierarchy": {
+    "direction": "Ed Dec 14 2026: Display exhibit should be basis of the identification. Since this is real world and owned. Then reliable articles etc.",
+    "tier_1_basis": "Ed's owned Dec 13 CHUDTHAI exhibit photos: whole garments, labels/cards/placards he photographed, grouped labels with confidence and label_basis. Real-world reference set for DINO retrieval and rule examples.",
+    "tier_2": "Exhibit QR sheets actually read (Chakri, Amarin, Boromphiman, Siwalai English); facts paraphrased, sheets/images not redistributed.",
+    "tier_3": "Reliable Thai primary/scholarly/museum articles, only to fill gaps and examine conflicts.",
+    "tier_4": "English secondary sources.",
+    "comparison_only": "Commercial internet images: comparison/rejects only, never training or reference basis.",
+    "conflict_rule": "Where articles conflict with labelled exhibit garments, flag the conflict; do not silently override the exhibit. Uncertain exhibit rows stay uncertain."
+  },
+  "mens_styles": {
+    "Suea Phra Ratchathan long-sleeve": {
+      "provenance": {
+        "labelled_exhibit": [],
+        "inferred_exhibit": [
+          19
+        ],
+        "uncertain_exhibit": [],
+        "sheets": "Tier 3 for construction detail",
+        "articles": "Tier 3 Thai, then Tier 4 English; never override labelled exhibit"
+      }
+    },
+    "Suea Phra Ratchathan short-sleeve": {
+      "provenance": {
+        "labelled_exhibit": [],
+        "inferred_exhibit": [
+          20
+        ],
+        "uncertain_exhibit": [],
+        "sheets": "Tier 3 for construction detail",
+        "articles": "Tier 3 Thai, then Tier 4 English; never override labelled exhibit"
+      }
+    },
+    "Suea Phra Ratchathan long-sleeve+sash": {
+      "provenance": {
+        "labelled_exhibit": [],
+        "inferred_exhibit": [
+          24,
+          26,
+          27
+        ],
+        "uncertain_exhibit": [],
+        "sheets": "Tier 3 for construction detail",
+        "articles": "Tier 3 Thai, then Tier 4 English; never override labelled exhibit"
+      }
+    }
+  },
+  "conflicts_flagged": [
+    {
+      "style": "Siwalai",
+      "exhibit": "Tier 1 #65/#68 recorded standing collar/long sleeves plus sabai",
+      "articles": "ICH Thai round collar; standing height unresolved",
+      "action": "flagged, exhibit not overridden; collar is not a deciding rule"
+    },
+    {
+      "style": "Chitralada vs Amarin",
+      "exhibit": "Tier 1 #13/#15/#16/#22/#23 uncertain",
+      "articles": "fabric/occasion split in Tier 3",
+      "action": "rows stay uncertain"
+    },
+    {
+      "style": "Amarin older-wearer variant",
+      "exhibit": "no labelled exhibit example identified",
+      "articles": "Tier 3 ICH Thai three-quarter sleeves/wide round collar",
+      "action": "gap-filling caution only, produces uncertain not a relabel"
+    },
+    {
+      "style": "Amarin belt / color",
+      "exhibit": "Tier 2 exhibit QR sheet: no belt; Tier 1 labelled #2/#9",
+      "articles": "Tier 4 NBT World English graphic Dec 14: belt optional, confirmed Amarin photographs silver-grey, yok frequently gold thread/full gold brocade",
+      "action": "flagged, exhibit hierarchy stands; belt=false and deciding rule unchanged; gold color not required visually, insignia corroboration only"
+    },
+    {
+      "style": "Chitralada vs Amarin metallic exclusivity",
+      "exhibit": "Tier 1 uncertain rows; Tier 2 Amarin gold/full gold, no Tier 2 Chitralada sheet",
+      "articles": "Tier 4 Google AI summary citing commercial PHAHURAT: Chitralada without metallic vs Amarin gold/silver. Tier 3 ICH has no explicit exclusion/silver skirt; PRD Amarin yok dok or gold; explicit QSMT wording secondary only; direct PHAHURAT check: page only Amarinนิยม gold-mixed/yok din thong, Chitralada plain bordered/all-over yok, same blouse/wrap, occasion/insignia — no without-metallic, silver/yok ngoen, or matmi in that comparison, fanpage credit; Google added/sharpened those",
+      "action": "table unverified; uncertain without a lean, close-up corroboration only"
+    }
+  ]
+}
